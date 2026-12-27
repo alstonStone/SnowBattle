@@ -1,0 +1,386 @@
+{
+  "format": "art_style",
+  "version": 2,
+  "pixels_per_meter": 64,
+  "game_name": "SnowBattle",
+  "view": "TOP_DOWN",
+  "top_down": {
+    "camera_tilt_degrees": 60.0,
+    "floor_shape": "TRUE",
+    "sun_elevation_degrees": 40.0,
+    "sun_direction_degrees": -35.0
+  },
+  "side_view": {
+    "camera_tilt_degrees": 0.0,
+    "sun_elevation_degrees": 40.0,
+    "sun_direction_degrees": -12.0
+  },
+  "light": {
+    "sun_strength": 2.2,
+    "sun_color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "shadow_softness_degrees": 0.0,
+    "ambient_strength": 0.4,
+    "ambient_color": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "fill_strength": 0.0,
+    "rim_strength": 0.0,
+    "source": "SUN",
+    "hdri_turn_degrees": 0.0,
+    "hdri_brightness": 1.0,
+    "hdri_file": ""
+  },
+  "color_limit": 64,
+  "team_colors": {
+    "per_character": 2,
+    "teams": [
+      {
+        "name": "Team 1",
+        "sections": [
+          "",
+          ""
+        ],
+        "save": true
+      }
+    ]
+  },
+  "godot_helper_scripts": true,
+  "renderer": "EEVEE",
+  "render_quality": 64,
+  "max_picture_size": 4096,
+  "look": {
+    "name": "Tinted Outline",
+    "look_type": "PIXEL",
+    "bands": "5",
+    "recolor": "RAMP",
+    "one_ramp": "",
+    "outline": "TINTED",
+    "outer": true,
+    "lines": true,
+    "thickness": 1,
+    "auto_dark": true,
+    "dark_color": [
+      0.07,
+      0.06,
+      0.1
+    ],
+    "cleanup": true,
+    "dither": false,
+    "dither_amount": 0.38344,
+    "balance": 0.0
+  },
+  "camera_tilt_degrees": 60.0,
+  "floor_shape": "TRUE",
+  "sun_strength": 2.2,
+  "sun_elevation_degrees": 40.0,
+  "sun_direction_degrees": -35.0,
+  "ambient_strength": 0.4,
+  "saved_looks": {},
+  "palette": [
+    "420016",
+    "620020",
+    "830728",
+    "a3212f",
+    "c23b36",
+    "dd6146",
+    "f28961",
+    "ffb186",
+    "581700",
+    "7e3100",
+    "a54e00",
+    "ca6e00",
+    "ed9121",
+    "f8a743",
+    "ffbe68",
+    "ffd590",
+    "4c3000",
+    "6b5000",
+    "897400",
+    "a69a00",
+    "c1c22b",
+    "d2cf4c",
+    "e1dc70",
+    "efe995",
+    "004116",
+    "00611b",
+    "00811b",
+    "00a213",
+    "00c20a",
+    "66d11d",
+    "9ade46",
+    "c4ec73",
+    "0e0051",
+    "130070",
+    "15008e",
+    "1200aa",
+    "030ec2",
+    "0057e5",
+    "008cfe",
+    "3bbcff",
+    "2b0051",
+    "440070",
+    "5e008e",
+    "7900a9",
+    "9502c2",
+    "bd3fd2",
+    "e26bdd",
+    "ff96e8",
+    "1c0706",
+    "2d120e",
+    "3e1e17",
+    "4f2c20",
+    "603b2a",
+    "825f4b",
+    "a48671",
+    "c6af9b",
+    "151515",
+    "252525",
+    "363636",
+    "484848",
+    "5a5a5a",
+    "797979",
+    "9a9a9a",
+    "bdbdbd"
+  ],
+  "palette_sections": [
+    {
+      "name": "Reds",
+      "dark_to_light": true,
+      "colors": [
+        "420016",
+        "620020",
+        "830728",
+        "a3212f",
+        "c23b36",
+        "dd6146",
+        "f28961",
+        "ffb186"
+      ]
+    },
+    {
+      "name": "Oranges",
+      "dark_to_light": true,
+      "colors": [
+        "581700",
+        "7e3100",
+        "a54e00",
+        "ca6e00",
+        "ed9121",
+        "f8a743",
+        "ffbe68",
+        "ffd590"
+      ]
+    },
+    {
+      "name": "Yellows",
+      "dark_to_light": true,
+      "colors": [
+        "4c3000",
+        "6b5000",
+        "897400",
+        "a69a00",
+        "c1c22b",
+        "d2cf4c",
+        "e1dc70",
+        "efe995"
+      ]
+    },
+    {
+      "name": "Greens",
+      "dark_to_light": true,
+      "colors": [
+        "004116",
+        "00611b",
+        "00811b",
+        "00a213",
+        "00c20a",
+        "66d11d",
+        "9ade46",
+        "c4ec73"
+      ]
+    },
+    {
+      "name": "Blues",
+      "dark_to_light": true,
+      "colors": [
+        "0e0051",
+        "130070",
+        "15008e",
+        "1200aa",
+        "030ec2",
+        "0057e5",
+        "008cfe",
+        "3bbcff"
+      ]
+    },
+    {
+      "name": "Purples",
+      "dark_to_light": true,
+      "colors": [
+        "2b0051",
+        "440070",
+        "5e008e",
+        "7900a9",
+        "9502c2",
+        "bd3fd2",
+        "e26bdd",
+        "ff96e8"
+      ]
+    },
+    {
+      "name": "Browns",
+      "dark_to_light": true,
+      "colors": [
+        "1c0706",
+        "2d120e",
+        "3e1e17",
+        "4f2c20",
+        "603b2a",
+        "825f4b",
+        "a48671",
+        "c6af9b"
+      ]
+    },
+    {
+      "name": "Grays",
+      "dark_to_light": true,
+      "colors": [
+        "151515",
+        "252525",
+        "363636",
+        "484848",
+        "5a5a5a",
+        "797979",
+        "9a9a9a",
+        "bdbdbd"
+      ]
+    }
+  ],
+  "palette_file": "SnowBattle_palette.gpl",
+  "godot_project": "",
+  "tools": {
+    "sprite_studio": {
+      "count": "8",
+      "sides": "RIGHT",
+      "frame_mode": "SNUG",
+      "border": 0,
+      "step": 1,
+      "motion": "KEEP",
+      "anchor": "FLOOR",
+      "save_tres": true,
+      "save_normal": true,
+      "save_map": true,
+      "save_teams": false,
+      "save_shadow": false,
+      "shadow_strength": 0.4,
+      "save_frames": false,
+      "save_gif": true,
+      "folder_automatic": true,
+      "folder": "Penguin/Animations/sprites",
+      "res_folder": "res://sprites"
+    },
+    "object_studio": {
+      "split": "COLLECTION",
+      "count": "1",
+      "anchor": "FLOOR",
+      "border": 0,
+      "collision": "BASE",
+      "base_height": 0.5,
+      "save_scene": true,
+      "save_normal": true,
+      "save_map": true,
+      "save_teams": false,
+      "save_shadow": false,
+      "shadow_strength": 0.4,
+      "look": "",
+      "folder_automatic": true,
+      "folder": "Penguin/Animations/objects",
+      "res_folder": "res://objects"
+    },
+    "icon_studio": {
+      "split": "COLLECTION",
+      "size_choice": "64",
+      "size_custom": 80,
+      "fit": "FIT",
+      "turn": 30.0,
+      "tilt": 25.0,
+      "border": 2,
+      "save_normal": false,
+      "save_teams": false,
+      "look": "",
+      "folder_automatic": true,
+      "folder": "Penguin/Animations/icons"
+    },
+    "map_studio": {
+      "turn": 0.0,
+      "chunk": "2048",
+      "save_scene": true,
+      "save_normal": true,
+      "collision": false,
+      "speed_far": 0.25,
+      "speed_middle": 0.6,
+      "speed_near": 1.3,
+      "spin_width": "540",
+      "spin_seconds": 6.0,
+      "spin_fps": 15,
+      "spin_color": [
+        0.13,
+        0.14,
+        0.18
+      ],
+      "spin_frames": false,
+      "look": "",
+      "folder_automatic": true,
+      "folder": "Penguin/Animations/maps",
+      "res_folder": "res://maps"
+    },
+    "building_studio": {
+      "make": "BUILDING",
+      "turn": 0.0,
+      "front_depth": 0.6,
+      "front_height": 0.3,
+      "collision": true,
+      "save_scene": true,
+      "save_normal": true,
+      "look": "",
+      "folder_automatic": true,
+      "folder": "Penguin/Animations/buildings",
+      "res_folder": "res://buildings"
+    },
+    "effect_studio": {
+      "glow": true,
+      "loop": "LOOP",
+      "step": 2,
+      "border": 0,
+      "anchor": "FLOOR",
+      "save_scene": true,
+      "save_gif": true,
+      "save_frames": false,
+      "look": "",
+      "folder_automatic": true,
+      "folder": "Penguin/Animations/effects",
+      "res_folder": "res://effects"
+    },
+    "ground_studio": {
+      "make": "TEXTURE",
+      "split": "COLLECTION",
+      "edges": "STITCH",
+      "tile": 1.0,
+      "blend": false,
+      "wobble": 0.4,
+      "solid": true,
+      "save_scene": true,
+      "save_normal": true,
+      "look": "",
+      "folder_automatic": true,
+      "folder": "Penguin/Animations/ground",
+      "res_folder": "res://ground"
+    }
+  }
+}

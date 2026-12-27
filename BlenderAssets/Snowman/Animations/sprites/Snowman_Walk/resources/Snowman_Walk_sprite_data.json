@@ -1,0 +1,131 @@
+{
+  "format": "studio_sprite",
+  "version": 1,
+  "tool": "Studio Tools 3.4",
+  "name": "Snowman_Walk",
+  "view": "top_down",
+  "pixels_per_meter": 64.0,
+  "camera_tilt_degrees": 60.0,
+  "floor_shape": "TRUE",
+  "look": "Tinted Outline",
+  "blended_shades": false,
+  "directions": 8,
+  "directions_row_order": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "direction_names": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "direction_angles_degrees": [
+    0.0,
+    45.0,
+    90.0,
+    135.0,
+    180.0,
+    225.0,
+    270.0,
+    315.0
+  ],
+  "ground_scale_y": 0.866025,
+  "frame_width": 112,
+  "frame_height": 102,
+  "offset": [
+    0.0,
+    -32.0
+  ],
+  "anchor_pixel": [
+    56,
+    83
+  ],
+  "pin_pixel_is_frame_center": false,
+  "foot_collider": {
+    "radius_x": 17.78,
+    "radius_y": 15.4
+  },
+  "animations": {
+    "Static Pose": {
+      "sheet": "Snowman_Walk_Static_Pose_sheet.png",
+      "frames": 1,
+      "hframes": 1,
+      "vframes": 8,
+      "columns": 1,
+      "rows": 8,
+      "directions_per_row": 1,
+      "frame_index": "direction * frames + frame",
+      "fps": 60.0,
+      "loop": true,
+      "loop_mode": "loop",
+      "frame_width": 112,
+      "frame_height": 102,
+      "pages": [
+        {
+          "sheet": "Snowman_Walk_Static_Pose_sheet.png",
+          "first_direction": 0,
+          "direction_count": 8,
+          "hframes": 1,
+          "vframes": 8
+        }
+      ],
+      "normal_sheets": [
+        "Snowman_Walk_Static_Pose_normal_sheet.png"
+      ]
+    },
+    "Scene Timeline": {
+      "sheet": "Snowman_Walk_Scene_Timeline_sheet.png",
+      "frames": 60,
+      "hframes": 36,
+      "vframes": 14,
+      "columns": 36,
+      "rows": 14,
+      "directions_per_row": 1,
+      "frame_index": "direction * frames + frame",
+      "fps": 60.0,
+      "loop": false,
+      "loop_mode": "once",
+      "frame_width": 112,
+      "frame_height": 102,
+      "pages": [
+        {
+          "sheet": "Snowman_Walk_Scene_Timeline_sheet.png",
+          "first_direction": 0,
+          "direction_count": 8,
+          "hframes": 36,
+          "vframes": 14
+        }
+      ],
+      "normal_sheets": [
+        "Snowman_Walk_Scene_Timeline_normal_sheet.png"
+      ]
+    }
+  },
+  "godot": {
+    "scenes": [
+      "Snowman_Walk.tscn"
+    ],
+    "team_choice": false
+  },
+  "made_from": "Snowman/Animations/Snowman_Walk.blend",
+  "files": {
+    "resources/Snowman_Walk_Static_Pose_sheet.png": "84cf0f3adc9daaaef2972a5c56b48101abb4c68e",
+    "resources/Snowman_Walk_Static_Pose_normal_sheet.png": "1dca388a680a1a97d90d7a436812342d9f6a845f",
+    "resources/Snowman_Walk_Scene_Timeline_sheet.png": "4cf6a0c33bcfaf63266a2e303670a175adb8b5c2",
+    "resources/Snowman_Walk_Scene_Timeline_normal_sheet.png": "a25c3ae92d52a247087f9e4b9563d603d7c90e96",
+    "resources/Snowman_Walk.gd": "c02dac9fbbcfbacba528f308da7d995777c6cd9e",
+    "resources/Snowman_Walk_frames.tres": "4a306b15b0100c964d15ff8342e1069876525f9e",
+    "Snowman_Walk.tscn": "5f0170371b70d49bf83a8d2dd52a3f240cd999f5"
+  }
+}

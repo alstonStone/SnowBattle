@@ -1,0 +1,131 @@
+{
+  "format": "studio_sprite",
+  "version": 1,
+  "tool": "Studio Tools 3.4",
+  "name": "Snowman_Windmill",
+  "view": "top_down",
+  "pixels_per_meter": 64.0,
+  "camera_tilt_degrees": 60.0,
+  "floor_shape": "TRUE",
+  "look": "Tinted Outline",
+  "blended_shades": false,
+  "directions": 8,
+  "directions_row_order": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "direction_names": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "direction_angles_degrees": [
+    0.0,
+    45.0,
+    90.0,
+    135.0,
+    180.0,
+    225.0,
+    270.0,
+    315.0
+  ],
+  "ground_scale_y": 0.866025,
+  "frame_width": 138,
+  "frame_height": 124,
+  "offset": [
+    0.0,
+    -33.0
+  ],
+  "anchor_pixel": [
+    69,
+    95
+  ],
+  "pin_pixel_is_frame_center": false,
+  "foot_collider": {
+    "radius_x": 17.78,
+    "radius_y": 15.4
+  },
+  "animations": {
+    "Static Pose": {
+      "sheet": "Snowman_Windmill_Static_Pose_sheet.png",
+      "frames": 1,
+      "hframes": 1,
+      "vframes": 8,
+      "columns": 1,
+      "rows": 8,
+      "directions_per_row": 1,
+      "frame_index": "direction * frames + frame",
+      "fps": 60.0,
+      "loop": true,
+      "loop_mode": "loop",
+      "frame_width": 138,
+      "frame_height": 124,
+      "pages": [
+        {
+          "sheet": "Snowman_Windmill_Static_Pose_sheet.png",
+          "first_direction": 0,
+          "direction_count": 8,
+          "hframes": 1,
+          "vframes": 8
+        }
+      ],
+      "normal_sheets": [
+        "Snowman_Windmill_Static_Pose_normal_sheet.png"
+      ]
+    },
+    "Scene Timeline": {
+      "sheet": "Snowman_Windmill_Scene_Timeline_sheet.png",
+      "frames": 30,
+      "hframes": 29,
+      "vframes": 9,
+      "columns": 29,
+      "rows": 9,
+      "directions_per_row": 1,
+      "frame_index": "direction * frames + frame",
+      "fps": 60.0,
+      "loop": true,
+      "loop_mode": "loop",
+      "frame_width": 138,
+      "frame_height": 124,
+      "pages": [
+        {
+          "sheet": "Snowman_Windmill_Scene_Timeline_sheet.png",
+          "first_direction": 0,
+          "direction_count": 8,
+          "hframes": 29,
+          "vframes": 9
+        }
+      ],
+      "normal_sheets": [
+        "Snowman_Windmill_Scene_Timeline_normal_sheet.png"
+      ]
+    }
+  },
+  "godot": {
+    "scenes": [
+      "Snowman_Windmill.tscn"
+    ],
+    "team_choice": false
+  },
+  "made_from": "Snowman/Animations/Snowman_Windmill.blend",
+  "files": {
+    "resources/Snowman_Windmill_Static_Pose_sheet.png": "d0fb782a1289eb77eab6954b1cd2d42d221e22f4",
+    "resources/Snowman_Windmill_Static_Pose_normal_sheet.png": "f35d5f4dbec0d6c4b759acf77f5ed5cdb0dbcc22",
+    "resources/Snowman_Windmill_Scene_Timeline_sheet.png": "c83e88192aa66bef79989ff77deed6a21332e729",
+    "resources/Snowman_Windmill_Scene_Timeline_normal_sheet.png": "e72c26c3548a0a0dc7cd57deadd65410134f2b52",
+    "resources/Snowman_Windmill.gd": "d19be6da2372298a71ed668566656f5018efbc11",
+    "resources/Snowman_Windmill_frames.tres": "d102106b9e7bb8d460141f9815f6393dbd590ca8",
+    "Snowman_Windmill.tscn": "4d49686d797fa48457d9cf04b3c27563dcd12909"
+  }
+}

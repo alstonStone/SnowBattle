@@ -1,0 +1,102 @@
+{
+  "format": "studio_sprite",
+  "version": 1,
+  "tool": "Studio Tools 3.4",
+  "name": "Penguin_Throw",
+  "view": "top_down",
+  "pixels_per_meter": 64.0,
+  "camera_tilt_degrees": 60.0,
+  "floor_shape": "TRUE",
+  "look": "Tinted Outline",
+  "blended_shades": false,
+  "directions": 8,
+  "directions_row_order": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "direction_names": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "direction_angles_degrees": [
+    0.0,
+    45.0,
+    90.0,
+    135.0,
+    180.0,
+    225.0,
+    270.0,
+    315.0
+  ],
+  "ground_scale_y": 0.866025,
+  "frame_width": 66,
+  "frame_height": 66,
+  "offset": [
+    0.0,
+    -21.0
+  ],
+  "anchor_pixel": [
+    33,
+    54
+  ],
+  "pin_pixel_is_frame_center": false,
+  "foot_collider": {
+    "radius_x": 6.9,
+    "radius_y": 5.97
+  },
+  "animations": {
+    "Scene Timeline": {
+      "sheet": "Penguin_Throw_Scene_Timeline_sheet.png",
+      "frames": 60,
+      "hframes": 60,
+      "vframes": 8,
+      "columns": 60,
+      "rows": 8,
+      "directions_per_row": 1,
+      "frame_index": "direction * frames + frame",
+      "fps": 60.0,
+      "loop": false,
+      "loop_mode": "once",
+      "frame_width": 66,
+      "frame_height": 66,
+      "pages": [
+        {
+          "sheet": "Penguin_Throw_Scene_Timeline_sheet.png",
+          "first_direction": 0,
+          "direction_count": 8,
+          "hframes": 60,
+          "vframes": 8
+        }
+      ],
+      "normal_sheets": [
+        "Penguin_Throw_Scene_Timeline_normal_sheet.png"
+      ]
+    }
+  },
+  "godot": {
+    "scenes": [
+      "Penguin_Throw.tscn"
+    ],
+    "team_choice": false
+  },
+  "made_from": "Penguin/Animations/Penguin_Throw.blend",
+  "files": {
+    "resources/Penguin_Throw_Scene_Timeline_sheet.png": "5972bcb4428d1f95b3bcaf15c050e13bf6a73652",
+    "resources/Penguin_Throw_Scene_Timeline_normal_sheet.png": "0ac916fd6af3b74254a93a073c00106cad041a93",
+    "resources/Penguin_Throw.gd": "23ef133dade63362cf9694783135c4ccfed02be2",
+    "resources/Penguin_Throw_frames.tres": "8a4de648df92f648aad702066ba7a9b57912903e",
+    "Penguin_Throw.tscn": "931ee85ca3bba593fa250dd9e0dbb11f2ddfeb0c"
+  }
+}

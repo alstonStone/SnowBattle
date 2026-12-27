@@ -1,0 +1,131 @@
+{
+  "format": "studio_sprite",
+  "version": 1,
+  "tool": "Studio Tools 3.4",
+  "name": "Snowman_Shoot",
+  "view": "top_down",
+  "pixels_per_meter": 64.0,
+  "camera_tilt_degrees": 60.0,
+  "floor_shape": "TRUE",
+  "look": "Tinted Outline",
+  "blended_shades": false,
+  "directions": 8,
+  "directions_row_order": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "direction_names": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N",
+    "NW",
+    "W",
+    "SW"
+  ],
+  "direction_angles_degrees": [
+    0.0,
+    45.0,
+    90.0,
+    135.0,
+    180.0,
+    225.0,
+    270.0,
+    315.0
+  ],
+  "ground_scale_y": 0.866025,
+  "frame_width": 114,
+  "frame_height": 106,
+  "offset": [
+    0.0,
+    -32.0
+  ],
+  "anchor_pixel": [
+    57,
+    85
+  ],
+  "pin_pixel_is_frame_center": false,
+  "foot_collider": {
+    "radius_x": 17.78,
+    "radius_y": 15.4
+  },
+  "animations": {
+    "Static Pose": {
+      "sheet": "Snowman_Shoot_Static_Pose_sheet.png",
+      "frames": 1,
+      "hframes": 1,
+      "vframes": 8,
+      "columns": 1,
+      "rows": 8,
+      "directions_per_row": 1,
+      "frame_index": "direction * frames + frame",
+      "fps": 60.0,
+      "loop": true,
+      "loop_mode": "loop",
+      "frame_width": 114,
+      "frame_height": 106,
+      "pages": [
+        {
+          "sheet": "Snowman_Shoot_Static_Pose_sheet.png",
+          "first_direction": 0,
+          "direction_count": 8,
+          "hframes": 1,
+          "vframes": 8
+        }
+      ],
+      "normal_sheets": [
+        "Snowman_Shoot_Static_Pose_normal_sheet.png"
+      ]
+    },
+    "Scene Timeline": {
+      "sheet": "Snowman_Shoot_Scene_Timeline_sheet.png",
+      "frames": 30,
+      "hframes": 30,
+      "vframes": 8,
+      "columns": 30,
+      "rows": 8,
+      "directions_per_row": 1,
+      "frame_index": "direction * frames + frame",
+      "fps": 60.0,
+      "loop": true,
+      "loop_mode": "loop",
+      "frame_width": 114,
+      "frame_height": 106,
+      "pages": [
+        {
+          "sheet": "Snowman_Shoot_Scene_Timeline_sheet.png",
+          "first_direction": 0,
+          "direction_count": 8,
+          "hframes": 30,
+          "vframes": 8
+        }
+      ],
+      "normal_sheets": [
+        "Snowman_Shoot_Scene_Timeline_normal_sheet.png"
+      ]
+    }
+  },
+  "godot": {
+    "scenes": [
+      "Snowman_Shoot.tscn"
+    ],
+    "team_choice": false
+  },
+  "made_from": "Snowman/Animations/Snowman_Shoot.blend",
+  "files": {
+    "resources/Snowman_Shoot_Static_Pose_sheet.png": "72a338d1506cf0f873c95b5414c14783cc2817ef",
+    "resources/Snowman_Shoot_Static_Pose_normal_sheet.png": "1d3af2e8e413daa1f3bb80eae25df3c51b231d26",
+    "resources/Snowman_Shoot_Scene_Timeline_sheet.png": "9f89b4b8e74e28cc8cb699691263121f16465a71",
+    "resources/Snowman_Shoot_Scene_Timeline_normal_sheet.png": "9a9ef417c3dd97ee58094a49466a07410957a2a5",
+    "resources/Snowman_Shoot.gd": "952e9ed37e42fea747adcb58c4026cdcd4ba1780",
+    "resources/Snowman_Shoot_frames.tres": "4b283f6e135eb24c84b1264d4a1ca27f3b5e8674",
+    "Snowman_Shoot.tscn": "c0a33609d9a68391fd7dde6453df1bf7251007c8"
+  }
+}
