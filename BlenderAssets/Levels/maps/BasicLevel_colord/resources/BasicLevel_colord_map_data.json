@@ -1,0 +1,688 @@
+{
+  "format": "studio_map",
+  "version": 1,
+  "tool": "Studio Tools 3.4",
+  "name": "BasicLevel_colord",
+  "pixels_per_meter": 64.0,
+  "camera_tilt_degrees": 60.0,
+  "view_angle": 0.0,
+  "ground_scale_y": 0.866025,
+  "origin": "The point 0, 0, 0 in Blender is at 0, 0",
+  "layers": [
+    {
+      "name": "Main",
+      "scroll_speed": 1.0,
+      "pictures": [
+        {
+          "picture": "BasicLevel_colord_0_0.png",
+          "x": -3202,
+          "y": -2934,
+          "width": 2048,
+          "height": 2048,
+          "normal": "BasicLevel_colord_0_0_normal.png"
+        },
+        {
+          "picture": "BasicLevel_colord_1_0.png",
+          "x": -1154,
+          "y": -2934,
+          "width": 2048,
+          "height": 2048,
+          "normal": "BasicLevel_colord_1_0_normal.png"
+        },
+        {
+          "picture": "BasicLevel_colord_2_0.png",
+          "x": 894,
+          "y": -2934,
+          "width": 2048,
+          "height": 2048,
+          "normal": "BasicLevel_colord_2_0_normal.png"
+        },
+        {
+          "picture": "BasicLevel_colord_3_0.png",
+          "x": 2942,
+          "y": -2934,
+          "width": 260,
+          "height": 2048,
+          "normal": "BasicLevel_colord_3_0_normal.png"
+        },
+        {
+          "picture": "BasicLevel_colord_0_1.png",
+          "x": -3202,
+          "y": -886,
+          "width": 2048,
+          "height": 2048,
+          "normal": "BasicLevel_colord_0_1_normal.png"
+        },
+        {
+          "picture": "BasicLevel_colord_1_1.png",
+          "x": -1154,
+          "y": -886,
+          "width": 2048,
+          "height": 2048,
+          "normal": "BasicLevel_colord_1_1_normal.png"
+        },
+        {
+          "picture": "BasicLevel_colord_2_1.png",
+          "x": 894,
+          "y": -886,
+          "width": 2048,
+          "height": 2048,
+          "normal": "BasicLevel_colord_2_1_normal.png"
+        },
+        {
+          "picture": "BasicLevel_colord_3_1.png",
+          "x": 2942,
+          "y": -886,
+          "width": 260,
+          "height": 2048,
+          "normal": "BasicLevel_colord_3_1_normal.png"
+        },
+        {
+          "picture": "BasicLevel_colord_0_2.png",
+          "x": -3202,
+          "y": 1162,
+          "width": 2048,
+          "height": 1612,
+          "normal": "BasicLevel_colord_0_2_normal.png"
+        },
+        {
+          "picture": "BasicLevel_colord_1_2.png",
+          "x": -1154,
+          "y": 1162,
+          "width": 2048,
+          "height": 1612,
+          "normal": "BasicLevel_colord_1_2_normal.png"
+        },
+        {
+          "picture": "BasicLevel_colord_2_2.png",
+          "x": 894,
+          "y": 1162,
+          "width": 2048,
+          "height": 1612,
+          "normal": "BasicLevel_colord_2_2_normal.png"
+        }
+      ]
+    }
+  ],
+  "collision": [
+    {
+      "points": [
+        [
+          10,
+          -2783
+        ],
+        [
+          -624,
+          -2730
+        ],
+        [
+          -1232,
+          -2572
+        ],
+        [
+          -1792,
+          -2312
+        ],
+        [
+          -2272,
+          -1971
+        ],
+        [
+          -2666,
+          -1555
+        ],
+        [
+          -2966,
+          -1070
+        ],
+        [
+          -3146,
+          -557
+        ],
+        [
+          -3206,
+          -36
+        ],
+        [
+          -3149,
+          537
+        ],
+        [
+          -2966,
+          1064
+        ],
+        [
+          -2666,
+          1549
+        ],
+        [
+          -2272,
+          1964
+        ],
+        [
+          -1792,
+          2305
+        ],
+        [
+          -1232,
+          2566
+        ],
+        [
+          -640,
+          2721
+        ],
+        [
+          -38,
+          2774
+        ],
+        [
+          624,
+          2724
+        ],
+        [
+          1232,
+          2566
+        ],
+        [
+          1792,
+          2305
+        ],
+        [
+          2272,
+          1964
+        ],
+        [
+          2666,
+          1549
+        ],
+        [
+          2966,
+          1064
+        ],
+        [
+          3149,
+          537
+        ],
+        [
+          3210,
+          2
+        ],
+        [
+          3149,
+          -544
+        ],
+        [
+          2966,
+          -1070
+        ],
+        [
+          2666,
+          -1555
+        ],
+        [
+          2272,
+          -1971
+        ],
+        [
+          1792,
+          -2312
+        ],
+        [
+          1232,
+          -2572
+        ],
+        [
+          624,
+          -2730
+        ]
+      ],
+      "kind": "edge"
+    },
+    {
+      "points": [
+        [
+          32,
+          -2669
+        ],
+        [
+          -611,
+          -2619
+        ],
+        [
+          -1181,
+          -2470
+        ],
+        [
+          -1715,
+          -2223
+        ],
+        [
+          -2179,
+          -1893
+        ],
+        [
+          -2563,
+          -1489
+        ],
+        [
+          -2848,
+          -1026
+        ],
+        [
+          -3021,
+          -533
+        ],
+        [
+          -3078,
+          -31
+        ],
+        [
+          -3021,
+          526
+        ],
+        [
+          -2848,
+          1019
+        ],
+        [
+          -2563,
+          1482
+        ],
+        [
+          -2182,
+          1884
+        ],
+        [
+          -1715,
+          2217
+        ],
+        [
+          -1181,
+          2463
+        ],
+        [
+          -611,
+          2613
+        ],
+        [
+          -32,
+          2663
+        ],
+        [
+          611,
+          2613
+        ],
+        [
+          1181,
+          2463
+        ],
+        [
+          1715,
+          2217
+        ],
+        [
+          2179,
+          1887
+        ],
+        [
+          2563,
+          1482
+        ],
+        [
+          2848,
+          1019
+        ],
+        [
+          3021,
+          526
+        ],
+        [
+          3078,
+          25
+        ],
+        [
+          3021,
+          -533
+        ],
+        [
+          2848,
+          -1026
+        ],
+        [
+          2563,
+          -1489
+        ],
+        [
+          2182,
+          -1890
+        ],
+        [
+          1715,
+          -2223
+        ],
+        [
+          1181,
+          -2470
+        ],
+        [
+          611,
+          -2619
+        ]
+      ],
+      "kind": "edge"
+    },
+    {
+      "points": [
+        [
+          3190,
+          19
+        ],
+        [
+          3133,
+          526
+        ],
+        [
+          2950,
+          1050
+        ],
+        [
+          2653,
+          1532
+        ],
+        [
+          2250,
+          1956
+        ],
+        [
+          1773,
+          2294
+        ],
+        [
+          1216,
+          2552
+        ],
+        [
+          611,
+          2710
+        ],
+        [
+          -26,
+          2760
+        ],
+        [
+          -611,
+          2710
+        ],
+        [
+          -1216,
+          2552
+        ],
+        [
+          -1773,
+          2294
+        ],
+        [
+          -2262,
+          1945
+        ],
+        [
+          -2653,
+          1532
+        ],
+        [
+          -2950,
+          1050
+        ],
+        [
+          -3133,
+          526
+        ],
+        [
+          -3190,
+          -25
+        ],
+        [
+          -3133,
+          -533
+        ],
+        [
+          -2950,
+          -1056
+        ],
+        [
+          -2653,
+          -1538
+        ],
+        [
+          -2250,
+          -1962
+        ],
+        [
+          -1773,
+          -2301
+        ],
+        [
+          -1216,
+          -2558
+        ],
+        [
+          -611,
+          -2716
+        ],
+        [
+          26,
+          -2766
+        ],
+        [
+          611,
+          -2716
+        ],
+        [
+          1216,
+          -2558
+        ],
+        [
+          1773,
+          -2301
+        ],
+        [
+          2262,
+          -1951
+        ],
+        [
+          2653,
+          -1538
+        ],
+        [
+          2950,
+          -1056
+        ],
+        [
+          3133,
+          -533
+        ]
+      ],
+      "kind": "edge"
+    },
+    {
+      "points": [
+        [
+          3059,
+          41
+        ],
+        [
+          3005,
+          512
+        ],
+        [
+          2829,
+          1014
+        ],
+        [
+          2547,
+          1468
+        ],
+        [
+          2160,
+          1876
+        ],
+        [
+          1699,
+          2203
+        ],
+        [
+          1174,
+          2447
+        ],
+        [
+          595,
+          2599
+        ],
+        [
+          51,
+          2646
+        ],
+        [
+          -51,
+          2646
+        ],
+        [
+          -595,
+          2599
+        ],
+        [
+          -1174,
+          2447
+        ],
+        [
+          -1699,
+          2203
+        ],
+        [
+          -2170,
+          1867
+        ],
+        [
+          -2547,
+          1468
+        ],
+        [
+          -2829,
+          1014
+        ],
+        [
+          -3005,
+          512
+        ],
+        [
+          -3059,
+          41
+        ],
+        [
+          -3059,
+          -48
+        ],
+        [
+          -3005,
+          -519
+        ],
+        [
+          -2829,
+          -1020
+        ],
+        [
+          -2547,
+          -1475
+        ],
+        [
+          -2160,
+          -1882
+        ],
+        [
+          -1699,
+          -2209
+        ],
+        [
+          -1174,
+          -2453
+        ],
+        [
+          -595,
+          -2605
+        ],
+        [
+          -51,
+          -2653
+        ],
+        [
+          51,
+          -2653
+        ],
+        [
+          595,
+          -2605
+        ],
+        [
+          1174,
+          -2453
+        ],
+        [
+          1699,
+          -2209
+        ],
+        [
+          2170,
+          -1874
+        ],
+        [
+          2547,
+          -1475
+        ],
+        [
+          2829,
+          -1020
+        ],
+        [
+          3005,
+          -519
+        ],
+        [
+          3059,
+          -48
+        ]
+      ],
+      "kind": "edge"
+    }
+  ],
+  "godot": {
+    "scenes": [
+      "BasicLevel_colord.tscn"
+    ]
+  },
+  "made_from": "Levels/BasicLevel_colord.blend",
+  "files": {
+    "resources/BasicLevel_colord_0_0.png": "18c3247f3806b09f05e148341ecdaded5792f4bb",
+    "resources/BasicLevel_colord_0_0_normal.png": "d9f613edbc6f10d7d14436554dc36813ac2f753c",
+    "resources/BasicLevel_colord_1_0.png": "b5513b8f837df8e0461499f317f4e58ee55856e2",
+    "resources/BasicLevel_colord_1_0_normal.png": "07cc5593ecad6ea2707463fa3c1c35a04db78bd3",
+    "resources/BasicLevel_colord_2_0.png": "2594124041d2de91331a2d5a6b5e474233b5278c",
+    "resources/BasicLevel_colord_2_0_normal.png": "c35a7d7b04c47431253a6f9866be925b7cab3485",
+    "resources/BasicLevel_colord_3_0.png": "bd5bdb9ab7fc6f228c2e391b8dcacacd59c47485",
+    "resources/BasicLevel_colord_3_0_normal.png": "ad0a8cad2fdf419cca1443c1a30662e0a7202e2b",
+    "resources/BasicLevel_colord_0_1.png": "ea3208aa07e11f613219b1a2f1d3adb1e5af37e4",
+    "resources/BasicLevel_colord_0_1_normal.png": "7ff7cc5615435035ddd94707acb541c3275326f0",
+    "resources/BasicLevel_colord_1_1.png": "52db5074c12dc9a524a5d2d6718d50a0db755d71",
+    "resources/BasicLevel_colord_1_1_normal.png": "52ced8aac3e23fa4b5cae3b542428d52b7963e67",
+    "resources/BasicLevel_colord_2_1.png": "1add9bfb0060321c321b387e11c875dad6c181bb",
+    "resources/BasicLevel_colord_2_1_normal.png": "e8dc305135e295d13eb1105237d9bd5a84d5fc5b",
+    "resources/BasicLevel_colord_3_1.png": "8bc0198ce3b442d157b0eb9e6c479ff16bab57c8",
+    "resources/BasicLevel_colord_3_1_normal.png": "9e03115a172d52a9128382fffa68bcfcec7a4e0b",
+    "resources/BasicLevel_colord_0_2.png": "717a50333650f450d00c634b04efa9800cb878ad",
+    "resources/BasicLevel_colord_0_2_normal.png": "2c03d4242ad9bb2b95a6e90a99d95e20247aec8e",
+    "resources/BasicLevel_colord_1_2.png": "9981deb176d3b51aadecc3de57922c800e9a2dcd",
+    "resources/BasicLevel_colord_1_2_normal.png": "048024a0f9664ec2eafc837bb36e4687d24a4ae8",
+    "resources/BasicLevel_colord_2_2.png": "be899635a483b1ef0965be8c777fdd4091cb8d49",
+    "resources/BasicLevel_colord_2_2_normal.png": "eeb44424329b987fdd323595fb5b303cae141665",
+    "BasicLevel_colord.tscn": "f7881ac6f570421ddc8327159ea69e6d8f472cf4"
+  }
+}
