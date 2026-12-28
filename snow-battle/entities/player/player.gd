@@ -1,42 +1,56 @@
 class_name Player
 extends CharacterBody2D
 
-@export var speed: = 1000.0
-var directions : Array[String] = [
-	"east", "south_east", "south", "south_west",
-	"west", "north_west", "north", "north_east",
-]
+enum State {IDLE, WALK, SLIDE}
+const ACTION:= ["idle","walk","slide"]
 
-@onready var number_of_directions:= directions.size()
-var facing: String = "south"
-@onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+@export var current_speed := 100.0
+@export var walk_speed := 100.0
+@export var slide_speed := 400.0
+@onready var animation_player: AnimationPlayer = $AnimationPlayer
+@onready var slide_timer: Timer = $ActionTimers/Slide_Timer
+
+var state: State = State.IDLE
+var facing: Direction.Dir = Direction.Dir.S
+
+
 
 func _physics_process(delta: float) -> void:
 	var input_direction = Input.get_vector("move_left","move_right","move_up","move_down")
-	velocity = input_direction * speed
+	move(input_direction)
+
+		
+
+
+
+func move(input_direction: Vector2) -> void:
+	if state != State.SLIDE:
+		velocity = input_direction * current_speed
+		if input_direction == Vector2.ZERO:
+			state = State.IDLE
+		else:
+			state = State.WALK
+			facing = Direction.from_vector(input_direction)
+			Direction.to_vector(facing)
+		if Input.is_action_just_pressed("slide"):
+			start_slide()
+	else:
+		velocity = Direction.to_vector(facing) * current_speed
+	update_animation()
 	move_and_slide()
-	
-
-	
-	# Only update facing while there is input. Without this check the
-	# character would snap to "east" every time the player stopped.
-	if input_direction != Vector2.ZERO:
-		facing = get_direction_name(input_direction)
 
 
 
+func update_animation() -> void:
+	animation_player.play("%s_%s" % [ACTION[state], Direction.SUFFIX[facing]])
 
 
+func start_slide() -> void:
+	current_speed = slide_speed
+	state = State.SLIDE
+	slide_timer.start()
 
-## Picture a pizza cut into 8 slices. Which slice does the vector point at?
-func get_direction_name(direction: Vector2) -> String:
-	# 1. The angle in radians: 0 is east, and it grows clockwise.
-	var angle := direction.angle()
 
-	# 2. Divide by the size of one slice, and round to the nearest slice.
-	var slice := roundi(angle / (TAU / number_of_directions))
-
-	# 3. angle() can be negative, so wrap the result into the range 0 to 7.
-	slice = wrapi(slice, 0, number_of_directions)
-	print(slice)
-	return directions[slice]
+func end_slide() -> void:
+	current_speed = walk_speed
+	state = State.IDLE
