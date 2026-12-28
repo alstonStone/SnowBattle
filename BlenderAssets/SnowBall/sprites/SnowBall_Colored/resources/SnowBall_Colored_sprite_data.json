@@ -1,7 +1,7 @@
 {
   "format": "studio_sprite",
   "version": 1,
-  "tool": "Studio Tools 3.4",
+  "tool": "Studio Tools 3.5",
   "name": "SnowBall_Colored",
   "view": "top_down",
   "pixels_per_meter": 64.0,
@@ -9,130 +9,108 @@
   "floor_shape": "TRUE",
   "look": "Tinted Outline",
   "blended_shades": false,
-  "directions": 16,
+  "directions": 8,
   "directions_row_order": [
     "S",
-    "SSE",
     "SE",
-    "ESE",
     "E",
-    "ENE",
     "NE",
-    "NNE",
     "N",
-    "NNW",
     "NW",
-    "WNW",
     "W",
-    "WSW",
-    "SW",
-    "SSW"
+    "SW"
   ],
   "direction_names": [
     "S",
-    "SSE",
     "SE",
-    "ESE",
     "E",
-    "ENE",
     "NE",
-    "NNE",
     "N",
-    "NNW",
     "NW",
-    "WNW",
     "W",
-    "WSW",
-    "SW",
-    "SSW"
+    "SW"
   ],
   "direction_angles_degrees": [
     0.0,
-    22.5,
     45.0,
-    67.5,
     90.0,
-    112.5,
     135.0,
-    157.5,
     180.0,
-    202.5,
     225.0,
-    247.5,
     270.0,
-    292.5,
-    315.0,
-    337.5
+    315.0
   ],
   "ground_scale_y": 0.866025,
-  "frame_width": 24,
-  "frame_height": 24,
+  "frame_width": 26,
+  "frame_height": 30,
   "offset": [
     0.0,
-    -0.0
+    -3.0
   ],
   "anchor_pixel": [
-    12,
-    12
+    13,
+    18
   ],
-  "pin_pixel_is_frame_center": true,
+  "pin_pixel_is_frame_center": false,
   "foot_collider": {
     "radius_x": 3.95,
     "radius_y": 3.42
   },
   "animations": {
-    "Static Pose": {
-      "sheet": "SnowBall_Colored_Static_Pose_sheet.png",
+    "Idle": {
+      "sheet": "SnowBall_Colored_Idle_sheet.png",
       "frames": 1,
       "hframes": 1,
-      "vframes": 16,
+      "vframes": 8,
       "columns": 1,
-      "rows": 16,
+      "rows": 8,
       "directions_per_row": 1,
       "frame_index": "direction * frames + frame",
       "fps": 60.0,
       "loop": true,
       "loop_mode": "loop",
-      "frame_width": 24,
-      "frame_height": 24,
+      "source": "Static Pose",
+      "frame_width": 26,
+      "frame_height": 30,
       "pages": [
         {
-          "sheet": "SnowBall_Colored_Static_Pose_sheet.png",
+          "sheet": "SnowBall_Colored_Idle_sheet.png",
           "first_direction": 0,
-          "direction_count": 16,
+          "direction_count": 8,
           "hframes": 1,
-          "vframes": 16
+          "vframes": 8
         }
       ],
       "normal_sheets": [
-        "SnowBall_Colored_Static_Pose_normal_sheet.png"
+        "SnowBall_Colored_Idle_normal_sheet.png"
       ]
     },
-    "SnowBallAction": {
-      "sheet": "SnowBall_Colored_SnowBallAction_sheet.png",
+    "Thrown": {
+      "sheet": "SnowBall_Colored_Thrown_sheet.png",
       "frames": 30,
       "hframes": 30,
-      "vframes": 16,
+      "vframes": 8,
       "columns": 30,
-      "rows": 16,
+      "rows": 8,
       "directions_per_row": 1,
       "frame_index": "direction * frames + frame",
       "fps": 60.0,
       "loop": true,
       "loop_mode": "loop",
-      "frame_width": 24,
-      "frame_height": 24,
+      "source": "Thrown",
+      "frame_width": 26,
+      "frame_height": 30,
       "pages": [
         {
-          "sheet": "SnowBall_Colored_SnowBallAction_sheet.png",
+          "sheet": "SnowBall_Colored_Thrown_sheet.png",
           "first_direction": 0,
-          "direction_count": 16,
+          "direction_count": 8,
           "hframes": 30,
-          "vframes": 16
+          "vframes": 8
         }
       ],
       "normal_sheets": [
-        "SnowBall_Colored_SnowBallAction_normal_sheet.png"
+        "SnowBall_Colored_Thrown_normal_sheet.png"
       ]
     }
   },
@@ -144,12 +122,12 @@
   },
   "made_from": "SnowBall/SnowBall_Colored.blend",
   "files": {
-    "resources/SnowBall_Colored_Static_Pose_sheet.png": "921bee0fafbc0574bc558fdaa5964e308c4e0ef3",
-    "resources/SnowBall_Colored_Static_Pose_normal_sheet.png": "20b50b37ba7e79af0b8d1d9ff4fde8a200eea528",
-    "resources/SnowBall_Colored_SnowBallAction_sheet.png": "9c6f8f62dc88668474ca0beb57b17307b3e82c91",
-    "resources/SnowBall_Colored_SnowBallAction_normal_sheet.png": "b14d25207ef96f879a5380e5d670f52b0797819c",
-    "resources/SnowBall_Colored.gd": "28264422e193d754f4677045ee1dac33c528dc6a",
-    "resources/SnowBall_Colored_frames.tres": "77865f4f3327374c905ddb105692cacbbbe5a092",
-    "SnowBall_Colored.tscn": "182d32d7edd975581c4f1806e426558b401e59d6"
+    "resources/SnowBall_Colored_Idle_sheet.png": "c4dcbcc86c25539cfff61d74de8d4855262e0930",
+    "resources/SnowBall_Colored_Idle_normal_sheet.png": "84ab21725d4a7e5b353cf3a362e2e7e7a1dd559e",
+    "resources/SnowBall_Colored_Thrown_sheet.png": "55e96ea5c6774af11f5207bcacbb46c43c304ab0",
+    "resources/SnowBall_Colored_Thrown_normal_sheet.png": "238b1aca9f0a181be6bf2079e0df34f079995e3b",
+    "resources/SnowBall_Colored.gd": "150e80258c3348893f530cddf69acbb80b3dcf82",
+    "resources/SnowBall_Colored_frames.tres": "c73d6a7c41c6729e72644ba22792e0cdc7f9390d",
+    "SnowBall_Colored.tscn": "34641c6e20732b83a0f6ba2ebba603fb81df903d"
   }
 }

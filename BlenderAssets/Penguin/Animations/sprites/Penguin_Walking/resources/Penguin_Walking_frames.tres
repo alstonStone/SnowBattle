@@ -1,9 +1,9 @@
 [gd_resource type="SpriteFrames" format=3]
 
-[ext_resource type="Texture2D" path="Penguin_Walking_Static_Pose_sheet.png" id="1"]
-[ext_resource type="Texture2D" path="Penguin_Walking_Static_Pose_normal_sheet.png" id="2"]
-[ext_resource type="Texture2D" path="Penguin_Walking_Scene_Timeline_sheet.png" id="3"]
-[ext_resource type="Texture2D" path="Penguin_Walking_Scene_Timeline_normal_sheet.png" id="4"]
+[ext_resource type="Texture2D" path="Penguin_Walking_Idle_sheet.png" id="1"]
+[ext_resource type="Texture2D" path="Penguin_Walking_Idle_normal_sheet.png" id="2"]
+[ext_resource type="Texture2D" path="Penguin_Walking_Walk_sheet.png" id="3"]
+[ext_resource type="Texture2D" path="Penguin_Walking_Walk_normal_sheet.png" id="4"]
 
 [sub_resource type="CanvasTexture" id="s1"]
 diffuse_texture = ExtResource("1")
@@ -1973,7 +1973,7 @@ animations = [{
 "texture": SubResource("s2")
 }],
 "loop": 1,
-"name": &"Static Pose_S",
+"name": &"Idle_S",
 "speed": 60.0
 }, {
 "frames": [{
@@ -1981,7 +1981,7 @@ animations = [{
 "texture": SubResource("s3")
 }],
 "loop": 1,
-"name": &"Static Pose_SE",
+"name": &"Idle_SE",
 "speed": 60.0
 }, {
 "frames": [{
@@ -1989,7 +1989,7 @@ animations = [{
 "texture": SubResource("s4")
 }],
 "loop": 1,
-"name": &"Static Pose_E",
+"name": &"Idle_E",
 "speed": 60.0
 }, {
 "frames": [{
@@ -1997,7 +1997,7 @@ animations = [{
 "texture": SubResource("s5")
 }],
 "loop": 1,
-"name": &"Static Pose_NE",
+"name": &"Idle_NE",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2005,7 +2005,7 @@ animations = [{
 "texture": SubResource("s6")
 }],
 "loop": 1,
-"name": &"Static Pose_N",
+"name": &"Idle_N",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2013,7 +2013,7 @@ animations = [{
 "texture": SubResource("s7")
 }],
 "loop": 1,
-"name": &"Static Pose_NW",
+"name": &"Idle_NW",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2021,7 +2021,7 @@ animations = [{
 "texture": SubResource("s8")
 }],
 "loop": 1,
-"name": &"Static Pose_W",
+"name": &"Idle_W",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2029,7 +2029,7 @@ animations = [{
 "texture": SubResource("s9")
 }],
 "loop": 1,
-"name": &"Static Pose_SW",
+"name": &"Idle_SW",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2214,7 +2214,7 @@ animations = [{
 "texture": SubResource("s70")
 }],
 "loop": 0,
-"name": &"Scene Timeline_S",
+"name": &"Walk_S",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2399,7 +2399,7 @@ animations = [{
 "texture": SubResource("s130")
 }],
 "loop": 0,
-"name": &"Scene Timeline_SE",
+"name": &"Walk_SE",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2584,7 +2584,7 @@ animations = [{
 "texture": SubResource("s190")
 }],
 "loop": 0,
-"name": &"Scene Timeline_E",
+"name": &"Walk_E",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2769,7 +2769,7 @@ animations = [{
 "texture": SubResource("s250")
 }],
 "loop": 0,
-"name": &"Scene Timeline_NE",
+"name": &"Walk_NE",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2954,7 +2954,7 @@ animations = [{
 "texture": SubResource("s310")
 }],
 "loop": 0,
-"name": &"Scene Timeline_N",
+"name": &"Walk_N",
 "speed": 60.0
 }, {
 "frames": [{
@@ -3139,7 +3139,7 @@ animations = [{
 "texture": SubResource("s370")
 }],
 "loop": 0,
-"name": &"Scene Timeline_NW",
+"name": &"Walk_NW",
 "speed": 60.0
 }, {
 "frames": [{
@@ -3324,7 +3324,7 @@ animations = [{
 "texture": SubResource("s430")
 }],
 "loop": 0,
-"name": &"Scene Timeline_W",
+"name": &"Walk_W",
 "speed": 60.0
 }, {
 "frames": [{
@@ -3509,6 +3509,6 @@ animations = [{
 "texture": SubResource("s490")
 }],
 "loop": 0,
-"name": &"Scene Timeline_SW",
+"name": &"Walk_SW",
 "speed": 60.0
 }]

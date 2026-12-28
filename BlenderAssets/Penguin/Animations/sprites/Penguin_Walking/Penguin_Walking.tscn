@@ -6,7 +6,7 @@
 [node name="Penguin_Walking" type="AnimatedSprite2D"]
 texture_filter = 1
 sprite_frames = ExtResource("1")
-animation = &"Static Pose_S"
-autoplay = "Static Pose_S"
+animation = &"Idle_S"
+autoplay = "Idle_S"
 offset = Vector2(0, -13)
 script = ExtResource("2")

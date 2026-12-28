@@ -1,7 +1,7 @@
 [gd_resource type="SpriteFrames" format=3]
 
-[ext_resource type="Texture2D" path="Penguin_Throw_Scene_Timeline_sheet.png" id="1"]
-[ext_resource type="Texture2D" path="Penguin_Throw_Scene_Timeline_normal_sheet.png" id="2"]
+[ext_resource type="Texture2D" path="Penguin_Throw_Throw_sheet.png" id="1"]
+[ext_resource type="Texture2D" path="Penguin_Throw_Throw_normal_sheet.png" id="2"]
 
 [sub_resource type="CanvasTexture" id="s1"]
 diffuse_texture = ExtResource("1")
@@ -2112,7 +2112,7 @@ animations = [{
 "texture": SubResource("s61")
 }],
 "loop": 0,
-"name": &"Scene Timeline_S",
+"name": &"Throw_S",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2297,7 +2297,7 @@ animations = [{
 "texture": SubResource("s121")
 }],
 "loop": 0,
-"name": &"Scene Timeline_SE",
+"name": &"Throw_SE",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2482,7 +2482,7 @@ animations = [{
 "texture": SubResource("s181")
 }],
 "loop": 0,
-"name": &"Scene Timeline_E",
+"name": &"Throw_E",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2667,7 +2667,7 @@ animations = [{
 "texture": SubResource("s241")
 }],
 "loop": 0,
-"name": &"Scene Timeline_NE",
+"name": &"Throw_NE",
 "speed": 60.0
 }, {
 "frames": [{
@@ -2852,7 +2852,7 @@ animations = [{
 "texture": SubResource("s301")
 }],
 "loop": 0,
-"name": &"Scene Timeline_N",
+"name": &"Throw_N",
 "speed": 60.0
 }, {
 "frames": [{
@@ -3037,7 +3037,7 @@ animations = [{
 "texture": SubResource("s361")
 }],
 "loop": 0,
-"name": &"Scene Timeline_NW",
+"name": &"Throw_NW",
 "speed": 60.0
 }, {
 "frames": [{
@@ -3222,7 +3222,7 @@ animations = [{
 "texture": SubResource("s421")
 }],
 "loop": 0,
-"name": &"Scene Timeline_W",
+"name": &"Throw_W",
 "speed": 60.0
 }, {
 "frames": [{
@@ -3407,6 +3407,6 @@ animations = [{
 "texture": SubResource("s481")
 }],
 "loop": 0,
-"name": &"Scene Timeline_SW",
+"name": &"Throw_SW",
 "speed": 60.0
 }]

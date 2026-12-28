@@ -1,0 +1,26 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="resources/BasicLevel_ShrunkDown.png" id="1"]
+[ext_resource type="Texture2D" path="resources/BasicLevel_ShrunkDown_normal.png" id="2"]
+
+[sub_resource type="CanvasTexture" id="s1"]
+diffuse_texture = ExtResource("1")
+normal_texture = ExtResource("2")
+
+
+[node name="BasicLevel_ShrunkDown" type="Node2D"]
+texture_filter = 1
+
+[node name="Main" type="Node2D" parent="."]
+z_index = -10
+
+[node name="Picture1" type="Sprite2D" parent="Main"]
+position = Vector2(-906, -830)
+texture = SubResource("s1")
+centered = false
+
+[node name="Walls" type="StaticBody2D" parent="."]
+
+[node name="Shape1" type="CollisionPolygon2D" parent="Walls"]
+polygon = PackedVector2Array(7, 706, -170, 692, -333, 649, -482, 580, -613, 487, -722, 372, -803, 240, -851, 102, -865, -18, -865, -45, -851, -166, -802, -306, -723, -434, -612, -551, -484, -642, -334, -712, -171, -755, -10, -769, 10, -769, 171, -755, 334, -712, 484, -642, 612, -551, 723, -434, 802, -306, 851, -166, 865, -45, 865, -18, 851, 102, 803, 240, 722, 372, 613, 487, 482, 580, 333, 649, 170, 692)
+build_mode = 1

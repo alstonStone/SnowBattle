@@ -1,7 +1,7 @@
 {
   "format": "studio_sprite",
   "version": 1,
-  "tool": "Studio Tools 3.4",
+  "tool": "Studio Tools 3.5",
   "name": "Penguin_Throw",
   "view": "top_down",
   "pixels_per_meter": 64.0,
@@ -57,8 +57,8 @@
     "radius_y": 5.97
   },
   "animations": {
-    "Scene Timeline": {
-      "sheet": "Penguin_Throw_Scene_Timeline_sheet.png",
+    "Throw": {
+      "sheet": "Penguin_Throw_Throw_sheet.png",
       "frames": 60,
       "hframes": 60,
       "vframes": 8,
@@ -69,11 +69,12 @@
       "fps": 60.0,
       "loop": false,
       "loop_mode": "once",
+      "source": "Scene Timeline",
       "frame_width": 66,
       "frame_height": 66,
       "pages": [
         {
-          "sheet": "Penguin_Throw_Scene_Timeline_sheet.png",
+          "sheet": "Penguin_Throw_Throw_sheet.png",
           "first_direction": 0,
           "direction_count": 8,
           "hframes": 60,
@@ -81,7 +82,7 @@
         }
       ],
       "normal_sheets": [
-        "Penguin_Throw_Scene_Timeline_normal_sheet.png"
+        "Penguin_Throw_Throw_normal_sheet.png"
       ]
     }
   },
@@ -93,10 +94,10 @@
   },
   "made_from": "Penguin/Animations/Penguin_Throw.blend",
   "files": {
-    "resources/Penguin_Throw_Scene_Timeline_sheet.png": "5972bcb4428d1f95b3bcaf15c050e13bf6a73652",
-    "resources/Penguin_Throw_Scene_Timeline_normal_sheet.png": "0ac916fd6af3b74254a93a073c00106cad041a93",
-    "resources/Penguin_Throw.gd": "23ef133dade63362cf9694783135c4ccfed02be2",
-    "resources/Penguin_Throw_frames.tres": "8a4de648df92f648aad702066ba7a9b57912903e",
-    "Penguin_Throw.tscn": "931ee85ca3bba593fa250dd9e0dbb11f2ddfeb0c"
+    "resources/Penguin_Throw_Throw_sheet.png": "5972bcb4428d1f95b3bcaf15c050e13bf6a73652",
+    "resources/Penguin_Throw_Throw_normal_sheet.png": "0ac916fd6af3b74254a93a073c00106cad041a93",
+    "resources/Penguin_Throw.gd": "59a602f7e6aa12a6a865ff69d2ee056602b8d5b7",
+    "resources/Penguin_Throw_frames.tres": "872340b2d5e407baa8d8dfbc507ee55aa97189f4",
+    "Penguin_Throw.tscn": "addb5b8ffaa3655312dd2b7076ac1fcdd0b51dbd"
   }
 }

@@ -1,7 +1,7 @@
 extends AnimatedSprite2D
 ## Made by Studio Tools. Every render replaces this file, so keep your own code in your own scene.
-## In your player's script, inside _physics_process():  $Penguin_Throw.play_toward("Scene Timeline", velocity)
-## Animations: Scene Timeline
+## In your player's script, inside _physics_process():  $Penguin_Throw.play_toward("Throw", velocity)
+## Animations: Throw
 
 const FACING: Array[StringName] = [&"S", &"SE", &"E", &"NE", &"N", &"NW", &"W", &"SW"]
 ## The tilted camera shows the floor this much flatter. Needed to turn a movement into the right direction.

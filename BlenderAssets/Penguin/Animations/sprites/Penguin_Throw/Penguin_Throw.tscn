@@ -6,7 +6,7 @@
 [node name="Penguin_Throw" type="AnimatedSprite2D"]
 texture_filter = 1
 sprite_frames = ExtResource("1")
-animation = &"Scene Timeline_S"
-autoplay = "Scene Timeline_S"
+animation = &"Throw_S"
+autoplay = "Throw_S"
 offset = Vector2(0, -21)
 script = ExtResource("2")

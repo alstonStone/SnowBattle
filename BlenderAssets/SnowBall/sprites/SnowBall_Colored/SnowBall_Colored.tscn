@@ -6,7 +6,7 @@
 [node name="SnowBall_Colored" type="AnimatedSprite2D"]
 texture_filter = 1
 sprite_frames = ExtResource("1")
-animation = &"Static Pose_S"
-autoplay = "Static Pose_S"
-offset = Vector2(0, -0)
+animation = &"Idle_S"
+autoplay = "Idle_S"
+offset = Vector2(0, -3)
 script = ExtResource("2")

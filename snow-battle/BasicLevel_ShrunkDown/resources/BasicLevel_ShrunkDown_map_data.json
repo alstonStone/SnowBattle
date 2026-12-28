@@ -1,0 +1,185 @@
+{
+  "format": "studio_map",
+  "version": 1,
+  "tool": "Studio Tools 3.5",
+  "name": "BasicLevel_ShrunkDown",
+  "pixels_per_meter": 64.0,
+  "camera_tilt_degrees": 60.0,
+  "view_angle": 0.0,
+  "ground_scale_y": 0.866025,
+  "origin": "The point 0, 0, 0 in Blender is at 0, 0",
+  "layers": [
+    {
+      "name": "Main",
+      "scroll_speed": 1.0,
+      "pictures": [
+        {
+          "picture": "BasicLevel_ShrunkDown.png",
+          "x": -906,
+          "y": -830,
+          "width": 1812,
+          "height": 1616,
+          "normal": "BasicLevel_ShrunkDown_normal.png"
+        }
+      ]
+    }
+  ],
+  "collision": [
+    {
+      "points": [
+        [
+          7,
+          706
+        ],
+        [
+          -170,
+          692
+        ],
+        [
+          -333,
+          649
+        ],
+        [
+          -482,
+          580
+        ],
+        [
+          -613,
+          487
+        ],
+        [
+          -722,
+          372
+        ],
+        [
+          -803,
+          240
+        ],
+        [
+          -851,
+          102
+        ],
+        [
+          -865,
+          -18
+        ],
+        [
+          -865,
+          -45
+        ],
+        [
+          -851,
+          -166
+        ],
+        [
+          -802,
+          -306
+        ],
+        [
+          -723,
+          -434
+        ],
+        [
+          -612,
+          -551
+        ],
+        [
+          -484,
+          -642
+        ],
+        [
+          -334,
+          -712
+        ],
+        [
+          -171,
+          -755
+        ],
+        [
+          -10,
+          -769
+        ],
+        [
+          10,
+          -769
+        ],
+        [
+          171,
+          -755
+        ],
+        [
+          334,
+          -712
+        ],
+        [
+          484,
+          -642
+        ],
+        [
+          612,
+          -551
+        ],
+        [
+          723,
+          -434
+        ],
+        [
+          802,
+          -306
+        ],
+        [
+          851,
+          -166
+        ],
+        [
+          865,
+          -45
+        ],
+        [
+          865,
+          -18
+        ],
+        [
+          851,
+          102
+        ],
+        [
+          803,
+          240
+        ],
+        [
+          722,
+          372
+        ],
+        [
+          613,
+          487
+        ],
+        [
+          482,
+          580
+        ],
+        [
+          333,
+          649
+        ],
+        [
+          170,
+          692
+        ]
+      ],
+      "kind": "edge"
+    }
+  ],
+  "godot": {
+    "scenes": [
+      "BasicLevel_ShrunkDown.tscn"
+    ]
+  },
+  "made_from": "Levels/BasicLevel_ShrunkDown.blend",
+  "files": {
+    "resources/BasicLevel_ShrunkDown.png": "f1b3872c9ed4e8304273eca036cc2dcb0bcf8615",
+    "resources/BasicLevel_ShrunkDown_normal.png": "d462e581d80a02978b6290b66f2a2d52c5798693",
+    "BasicLevel_ShrunkDown.tscn": "663fc51ba058f5bc17076eb93b15d11809655a67"
+  }
+}

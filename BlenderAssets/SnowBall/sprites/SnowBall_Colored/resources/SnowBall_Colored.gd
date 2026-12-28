@@ -1,9 +1,9 @@
 extends AnimatedSprite2D
 ## Made by Studio Tools. Every render replaces this file, so keep your own code in your own scene.
-## In your player's script, inside _physics_process():  $SnowBall_Colored.play_toward("Static Pose", velocity)
-## Animations: Static Pose, SnowBallAction
+## In your player's script, inside _physics_process():  $SnowBall_Colored.play_toward("Idle", velocity)
+## Animations: Idle, Thrown
 
-const FACING: Array[StringName] = [&"S", &"SSE", &"SE", &"ESE", &"E", &"ENE", &"NE", &"NNE", &"N", &"NNW", &"NW", &"WNW", &"W", &"WSW", &"SW", &"SSW"]
+const FACING: Array[StringName] = [&"S", &"SE", &"E", &"NE", &"N", &"NW", &"W", &"SW"]
 ## The tilted camera shows the floor this much flatter. Needed to turn a movement into the right direction.
 const FLOOR_HEIGHT := 0.866025
 

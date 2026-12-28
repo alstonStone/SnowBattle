@@ -1,7 +1,7 @@
 extends AnimatedSprite2D
 ## Made by Studio Tools. Every render replaces this file, so keep your own code in your own scene.
-## In your player's script, inside _physics_process():  $Snowman_Walk.play_toward("Static Pose", velocity)
-## Animations: Static Pose, Scene Timeline
+## In your player's script, inside _physics_process():  $Snowman_Walk.play_toward("Walk", velocity)
+## Animations: Idle, Walk
 
 const FACING: Array[StringName] = [&"S", &"SE", &"E", &"NE", &"N", &"NW", &"W", &"SW"]
 ## The tilted camera shows the floor this much flatter. Needed to turn a movement into the right direction.

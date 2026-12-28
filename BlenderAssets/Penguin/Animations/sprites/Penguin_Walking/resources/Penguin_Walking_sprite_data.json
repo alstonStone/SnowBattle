@@ -1,7 +1,7 @@
 {
   "format": "studio_sprite",
   "version": 1,
-  "tool": "Studio Tools 3.4",
+  "tool": "Studio Tools 3.5",
   "name": "Penguin_Walking",
   "view": "top_down",
   "pixels_per_meter": 64.0,
@@ -57,8 +57,8 @@
     "radius_y": 6.25
   },
   "animations": {
-    "Static Pose": {
-      "sheet": "Penguin_Walking_Static_Pose_sheet.png",
+    "Idle": {
+      "sheet": "Penguin_Walking_Idle_sheet.png",
       "frames": 1,
       "hframes": 1,
       "vframes": 8,
@@ -69,11 +69,12 @@
       "fps": 60.0,
       "loop": true,
       "loop_mode": "loop",
+      "source": "Static Pose",
       "frame_width": 50,
       "frame_height": 50,
       "pages": [
         {
-          "sheet": "Penguin_Walking_Static_Pose_sheet.png",
+          "sheet": "Penguin_Walking_Idle_sheet.png",
           "first_direction": 0,
           "direction_count": 8,
           "hframes": 1,
@@ -81,11 +82,11 @@
         }
       ],
       "normal_sheets": [
-        "Penguin_Walking_Static_Pose_normal_sheet.png"
+        "Penguin_Walking_Idle_normal_sheet.png"
       ]
     },
-    "Scene Timeline": {
-      "sheet": "Penguin_Walking_Scene_Timeline_sheet.png",
+    "Walk": {
+      "sheet": "Penguin_Walking_Walk_sheet.png",
       "frames": 60,
       "hframes": 60,
       "vframes": 8,
@@ -96,11 +97,12 @@
       "fps": 60.0,
       "loop": false,
       "loop_mode": "once",
+      "source": "Scene Timeline",
       "frame_width": 50,
       "frame_height": 50,
       "pages": [
         {
-          "sheet": "Penguin_Walking_Scene_Timeline_sheet.png",
+          "sheet": "Penguin_Walking_Walk_sheet.png",
           "first_direction": 0,
           "direction_count": 8,
           "hframes": 60,
@@ -108,7 +110,7 @@
         }
       ],
       "normal_sheets": [
-        "Penguin_Walking_Scene_Timeline_normal_sheet.png"
+        "Penguin_Walking_Walk_normal_sheet.png"
       ]
     }
   },
@@ -120,12 +122,12 @@
   },
   "made_from": "Penguin/Animations/Penguin_Walking.blend",
   "files": {
-    "resources/Penguin_Walking_Static_Pose_sheet.png": "eca359305452ceeaa2ee2a4cd7b772dff31ce149",
-    "resources/Penguin_Walking_Static_Pose_normal_sheet.png": "7afb4ddedb59da6f00a3a7952e7d62688e7cc97e",
-    "resources/Penguin_Walking_Scene_Timeline_sheet.png": "635918585ca04367e43f41ab235c4d31a91cc3f2",
-    "resources/Penguin_Walking_Scene_Timeline_normal_sheet.png": "df9d030cb0f0247e5b47ec7128ba908471b1ccf6",
-    "resources/Penguin_Walking.gd": "6a383bdc9dc7626b473e651531f986d55f15671d",
-    "resources/Penguin_Walking_frames.tres": "5ffc6e458614d8ddf10370949e71ee5f15c3a3f2",
-    "Penguin_Walking.tscn": "5370dad9ebe9ee84fc23faf71d63daeffe5fb568"
+    "resources/Penguin_Walking_Idle_sheet.png": "65ad7aa3f8d91191499ee58a8be7b8bec74c1be3",
+    "resources/Penguin_Walking_Idle_normal_sheet.png": "03afc62d7581a92c6113d93eea0cd6e9d7a53065",
+    "resources/Penguin_Walking_Walk_sheet.png": "635918585ca04367e43f41ab235c4d31a91cc3f2",
+    "resources/Penguin_Walking_Walk_normal_sheet.png": "df9d030cb0f0247e5b47ec7128ba908471b1ccf6",
+    "resources/Penguin_Walking.gd": "424832924c16f0c8d8e0159bccbff037b6a5484b",
+    "resources/Penguin_Walking_frames.tres": "f9839afda6802ec051ba3b27675cecd2d85685f6",
+    "Penguin_Walking.tscn": "a190ef4d9f746654b96e572942cb9c775d8f2ec8"
   }
 }
