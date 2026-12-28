@@ -1,7 +1,7 @@
 class_name Player
 extends CharacterBody2D
 
-@export var speed: = 4000.0
+@export var speed: = 1000.0
 var directions : Array[String] = [
 	"east", "south_east", "south", "south_west",
 	"west", "north_west", "north", "north_east",
@@ -22,8 +22,7 @@ func _physics_process(delta: float) -> void:
 	# character would snap to "east" every time the player stopped.
 	if input_direction != Vector2.ZERO:
 		facing = get_direction_name(input_direction)
-		sprite.global_rotation = input_direction.angle() + (TAU/4)
-		print(facing)
+
 
 
 
