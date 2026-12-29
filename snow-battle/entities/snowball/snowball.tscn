@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dj0c43htrthvk"]
 
 [ext_resource type="Texture2D" uid="uid://ccd4tiqfk587d" path="res://entities/snowball/snowball_assets/SnowBall_Colored_Thrown_sheet.png" id="1_p5mcj"]
+[ext_resource type="Script" uid="uid://cj7e48765ga1j" path="res://entities/snowball/snowball.gd" id="1_vvb8s"]
 
 [sub_resource type="Animation" id="Animation_vvb8s"]
 length = 0.001
@@ -486,7 +487,11 @@ _data = {
 &"thrown_w": SubResource("Animation_i7w4o")
 }
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_p5mcj"]
+radius = 13.0
+
 [node name="Snowball" type="Area2D" unique_id=1842074781]
+script = ExtResource("1_vvb8s")
 
 [node name="SnowballSprite" type="Sprite2D" parent="." unique_id=2059983668]
 texture = ExtResource("1_p5mcj")
@@ -495,3 +500,7 @@ vframes = 8
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=719332776]
 libraries/ = SubResource("AnimationLibrary_vvb8s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1723680751]
+position = Vector2(0, -2)
+shape = SubResource("CircleShape2D_p5mcj")

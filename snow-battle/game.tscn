@@ -1,10 +1,14 @@
 [gd_scene format=3 uid="uid://ci03uuina1tq6"]
 
 [ext_resource type="PackedScene" path="res://BasicLevel_ShrunkDown/BasicLevel_ShrunkDown.tscn" id="1_e2o6t"]
+[ext_resource type="Script" uid="uid://cno5vo234tfgi" path="res://game.gd" id="1_feb5d"]
 [ext_resource type="PackedScene" uid="uid://bpkrif8solhw0" path="res://entities/player/Player.tscn" id="2_feb5d"]
 
 [node name="Game" type="Node2D" unique_id=916303497]
+script = ExtResource("1_feb5d")
 
 [node name="BasicLevel_ShrunkDown" parent="." unique_id=998676731 instance=ExtResource("1_e2o6t")]
 
 [node name="Player" parent="." unique_id=1573592722 instance=ExtResource("2_feb5d")]
+
+[connection signal="snowball_thrown" from="Player" to="." method="create_thrown_snowball"]
