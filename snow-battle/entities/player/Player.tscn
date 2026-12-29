@@ -1111,7 +1111,7 @@ tracks/3/keys = {
 
 [sub_resource type="Animation" id="Animation_unwxu"]
 resource_name = "throw_s"
-length = 0.5000016927437857
+length = 0.5
 step = 0.016666668
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -1804,6 +1804,7 @@ libraries/ = SubResource("AnimationLibrary_ux552")
 one_shot = true
 
 [node name="ThrowTimer" type="Timer" parent="ActionTimers" unique_id=394338399]
+wait_time = 0.5
 one_shot = true
 
 [node name="AttackPoint" type="Marker2D" parent="." unique_id=1416996647]
