@@ -41,28 +41,28 @@
     315.0
   ],
   "ground_scale_y": 0.866025,
-  "frame_width": 66,
-  "frame_height": 66,
+  "frame_width": 64,
+  "frame_height": 106,
   "offset": [
     0.0,
-    -21.0
+    -0.0
   ],
   "anchor_pixel": [
-    33,
-    54
+    32,
+    53
   ],
-  "pin_pixel_is_frame_center": false,
+  "pin_pixel_is_frame_center": true,
   "foot_collider": {
-    "radius_x": 6.9,
-    "radius_y": 5.97
+    "radius_x": 7.22,
+    "radius_y": 6.25
   },
   "animations": {
     "Throw": {
       "sheet": "Penguin_Throw_Throw_sheet.png",
-      "frames": 60,
-      "hframes": 60,
+      "frames": 30,
+      "hframes": 30,
       "vframes": 8,
-      "columns": 60,
+      "columns": 30,
       "rows": 8,
       "directions_per_row": 1,
       "frame_index": "direction * frames + frame",
@@ -70,14 +70,14 @@
       "loop": false,
       "loop_mode": "once",
       "source": "Scene Timeline",
-      "frame_width": 66,
-      "frame_height": 66,
+      "frame_width": 64,
+      "frame_height": 106,
       "pages": [
         {
           "sheet": "Penguin_Throw_Throw_sheet.png",
           "first_direction": 0,
           "direction_count": 8,
-          "hframes": 60,
+          "hframes": 30,
           "vframes": 8
         }
       ],
@@ -94,10 +94,10 @@
   },
   "made_from": "Penguin/Animations/Penguin_Throw.blend",
   "files": {
-    "resources/Penguin_Throw_Throw_sheet.png": "5972bcb4428d1f95b3bcaf15c050e13bf6a73652",
-    "resources/Penguin_Throw_Throw_normal_sheet.png": "0ac916fd6af3b74254a93a073c00106cad041a93",
+    "resources/Penguin_Throw_Throw_sheet.png": "3eb3035db953b7129efaa3bafa4adf5f50570ccb",
+    "resources/Penguin_Throw_Throw_normal_sheet.png": "033b31dd707dd76f1f254dbfa538d7ecca4a3a5e",
     "resources/Penguin_Throw.gd": "59a602f7e6aa12a6a865ff69d2ee056602b8d5b7",
-    "resources/Penguin_Throw_frames.tres": "872340b2d5e407baa8d8dfbc507ee55aa97189f4",
-    "Penguin_Throw.tscn": "addb5b8ffaa3655312dd2b7076ac1fcdd0b51dbd"
+    "resources/Penguin_Throw_frames.tres": "b036006b69cdfa0759a46b00c134228ac8fa85d2",
+    "Penguin_Throw.tscn": "9dcf44414032d788e6e6c0080d85bbe06c6e407e"
   }
 }

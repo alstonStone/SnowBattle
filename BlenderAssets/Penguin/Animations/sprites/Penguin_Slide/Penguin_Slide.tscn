@@ -8,5 +8,5 @@ texture_filter = 1
 sprite_frames = ExtResource("1")
 animation = &"Slide_S"
 autoplay = "Slide_S"
-offset = Vector2(0, -7)
+offset = Vector2(0, -0)
 script = ExtResource("2")

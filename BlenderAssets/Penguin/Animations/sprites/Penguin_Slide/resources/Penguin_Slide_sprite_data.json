@@ -42,16 +42,16 @@
   ],
   "ground_scale_y": 0.866025,
   "frame_width": 66,
-  "frame_height": 64,
+  "frame_height": 78,
   "offset": [
     0.0,
-    -7.0
+    -0.0
   ],
   "anchor_pixel": [
     33,
     39
   ],
-  "pin_pixel_is_frame_center": false,
+  "pin_pixel_is_frame_center": true,
   "foot_collider": {
     "radius_x": 7.22,
     "radius_y": 6.25
@@ -71,7 +71,7 @@
       "loop_mode": "once",
       "source": "Scene Timeline",
       "frame_width": 66,
-      "frame_height": 64,
+      "frame_height": 78,
       "pages": [
         {
           "sheet": "Penguin_Slide_Slide_sheet.png",
@@ -94,10 +94,10 @@
   },
   "made_from": "Penguin/Animations/Penguin_Slide.blend",
   "files": {
-    "resources/Penguin_Slide_Slide_sheet.png": "8ff09c010f0b809ac00d70963a7b2083ee727595",
-    "resources/Penguin_Slide_Slide_normal_sheet.png": "28e5c9adea63023fae1d865b3e6507c6ebec6500",
+    "resources/Penguin_Slide_Slide_sheet.png": "46420d8b0c843f047427d89c298f8bf8fb2f2a15",
+    "resources/Penguin_Slide_Slide_normal_sheet.png": "f2bac16e92517fd8fc5ca27d2395a895b48bfe3a",
     "resources/Penguin_Slide.gd": "81ed48382992bb1c722595395f7f15549902b24b",
-    "resources/Penguin_Slide_frames.tres": "2f0182440f338b62c68a62c2bd01d2d49776c841",
-    "Penguin_Slide.tscn": "bbd1f4e8121024bf855edf36701398d4677aa680"
+    "resources/Penguin_Slide_frames.tres": "6a3c79dae0ff62570d8365c219d4536ac53fba2b",
+    "Penguin_Slide.tscn": "e6a3d87fcfb0fa5536e8c5093d38d73768d93532"
   }
 }
