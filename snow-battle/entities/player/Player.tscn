@@ -1805,10 +1805,7 @@ one_shot = true
 [node name="ThrowTimer" type="Timer" parent="ActionTimers" unique_id=394338399]
 one_shot = true
 
-[node name="AttackPivot" type="Marker2D" parent="." unique_id=1416996647]
-
-[node name="ProjectileSpawnPoint" type="Marker2D" parent="AttackPivot" unique_id=1591924201]
-position = Vector2(-13, -16)
+[node name="AttackPoint" type="Marker2D" parent="." unique_id=1416996647]
 
 [connection signal="timeout" from="ActionTimers/SlideTimer" to="." method="end_slide"]
 [connection signal="timeout" from="ActionTimers/ThrowTimer" to="." method="end_throw"]

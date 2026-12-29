@@ -12,10 +12,11 @@ signal snowball_thrown(d:Direction.Dir, gp:Vector2)
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var slide_timer: Timer = $ActionTimers/SlideTimer
 @onready var throw_timer: Timer = $ActionTimers/ThrowTimer
-@onready var projectile_spawn_point: Marker2D = $AttackPivot/ProjectileSpawnPoint
+@onready var attack_point: Marker2D = $AttackPoint
 
 var state: State = State.IDLE
 var facing: Direction.Dir = Direction.Dir.S
+var throw_vector: = Vector2.DOWN
 
 
 
@@ -39,10 +40,6 @@ func move(input_direction: Vector2) -> void:
 		else:
 			state = State.WALK
 			facing = Direction.from_vector(input_direction)
-			Direction.to_vector(facing)
-
-
-		
 	else:
 		velocity = Direction.to_vector(facing) * current_speed
 	update_animation()
@@ -69,7 +66,8 @@ func end_slide() -> void:
 
 
 func start_throw() -> void:
-	throw_snowball()
+	throw_vector = (get_global_mouse_position() - global_position).normalized()
+	facing = Direction.from_vector(throw_vector)
 	state = State.THROW
 	current_speed = 0
 	throw_timer.start()
@@ -77,10 +75,11 @@ func start_throw() -> void:
 
 
 func end_throw() -> void:
+	throw_snowball()
 	current_speed = walk_speed
 	state = State.IDLE
 	
 
 
 func throw_snowball() -> void:
-	snowball_thrown.emit(facing,projectile_spawn_point.global_position)
+	snowball_thrown.emit(throw_vector,attack_point.global_position)
