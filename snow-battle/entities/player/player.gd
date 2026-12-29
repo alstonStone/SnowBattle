@@ -16,6 +16,7 @@ signal snowball_thrown(d:Direction.Dir, gp:Vector2)
 
 var state: State = State.IDLE
 var facing: Direction.Dir = Direction.Dir.S
+var last_direction: Direction.Dir = Direction.Dir.S
 var throw_vector: = Vector2.DOWN
 
 
@@ -29,6 +30,8 @@ func _physics_process(delta: float) -> void:
 func move(input_direction: Vector2) -> void:
 	if state == State.WALK or state == State.IDLE:
 		if Input.is_action_pressed("slide"):
+			facing = Direction.from_vector(input_direction)
+			last_direction = facing
 			start_slide()
 			return
 		if Input.is_action_pressed("throw"):
@@ -41,7 +44,7 @@ func move(input_direction: Vector2) -> void:
 			state = State.WALK
 			facing = Direction.from_vector(input_direction)
 	else:
-		velocity = Direction.to_vector(facing) * current_speed
+		velocity = Direction.to_vector(last_direction) * current_speed
 	update_animation()
 	move_and_slide()
 
