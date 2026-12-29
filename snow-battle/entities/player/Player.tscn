@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://e2pje688uu8m" path="res://entities/player/player_assets/Penguin_Throw_Throw_sheet.png" id="4_g3lhm"]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_l3c03"]
-radius = 17.0
+radius = 11.045361
 
 [sub_resource type="Animation" id="Animation_eaotn"]
 length = 0.001
@@ -901,8 +901,9 @@ tracks/3/keys = {
 "values": [360, 419]
 }
 
-[sub_resource type="Animation" id="Animation_i3i7k"]
+[sub_resource type="Animation" id="Animation_2fpie"]
 resource_name = "throw_e"
+length = 0.5
 step = 0.016666668
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -947,14 +948,15 @@ tracks/3/path = NodePath("PlayerSprite:frame")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 1),
+"times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [120, 179]
+"values": [60, 89]
 }
 
-[sub_resource type="Animation" id="Animation_5qbdv"]
+[sub_resource type="Animation" id="Animation_i3i7k"]
 resource_name = "throw_n"
+length = 0.5
 step = 0.016666668
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -978,7 +980,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [60]
+"values": [30]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -999,14 +1001,15 @@ tracks/3/path = NodePath("PlayerSprite:frame")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 1),
+"times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [240, 299]
+"values": [120, 149]
 }
 
 [sub_resource type="Animation" id="Animation_m3vrt"]
 resource_name = "throw_ne"
+length = 0.5
 step = 0.016666668
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -1030,7 +1033,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [60]
+"values": [30]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -1051,14 +1054,15 @@ tracks/3/path = NodePath("PlayerSprite:frame")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 1),
+"times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [180, 239]
+"values": [90, 119]
 }
 
-[sub_resource type="Animation" id="Animation_wbbrj"]
+[sub_resource type="Animation" id="Animation_5qbdv"]
 resource_name = "throw_nw"
+length = 0.5
 step = 0.016666668
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -1082,7 +1086,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [60]
+"values": [30]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -1103,10 +1107,10 @@ tracks/3/path = NodePath("PlayerSprite:frame")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 1),
+"times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [300, 359]
+"values": [150, 179]
 }
 
 [sub_resource type="Animation" id="Animation_unwxu"]
@@ -1162,8 +1166,9 @@ tracks/3/keys = {
 "values": [0, 29]
 }
 
-[sub_resource type="Animation" id="Animation_2fpie"]
+[sub_resource type="Animation" id="Animation_wbbrj"]
 resource_name = "throw_se"
+length = 0.5
 step = 0.016666668
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -1187,7 +1192,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [60]
+"values": [30]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -1208,66 +1213,15 @@ tracks/3/path = NodePath("PlayerSprite:frame")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 1),
+"times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [60, 119]
-}
-
-[sub_resource type="Animation" id="Animation_ck0hy"]
-resource_name = "throw_sw"
-step = 0.016666668
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("PlayerSprite:texture")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [ExtResource("4_g3lhm")]
-}
-tracks/1/type = "value"
-tracks/1/imported = false
-tracks/1/enabled = true
-tracks/1/path = NodePath("PlayerSprite:hframes")
-tracks/1/interp = 1
-tracks/1/loop_wrap = true
-tracks/1/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [60]
-}
-tracks/2/type = "value"
-tracks/2/imported = false
-tracks/2/enabled = true
-tracks/2/path = NodePath("PlayerSprite:vframes")
-tracks/2/interp = 1
-tracks/2/loop_wrap = true
-tracks/2/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [8]
-}
-tracks/3/type = "value"
-tracks/3/imported = false
-tracks/3/enabled = true
-tracks/3/path = NodePath("PlayerSprite:frame")
-tracks/3/interp = 1
-tracks/3/loop_wrap = true
-tracks/3/keys = {
-"times": PackedFloat32Array(0, 1),
-"transitions": PackedFloat32Array(1, 1),
-"update": 0,
-"values": [420, 479]
+"values": [30, 59]
 }
 
 [sub_resource type="Animation" id="Animation_m1mwl"]
-resource_name = "throw_w"
+resource_name = "throw_sw"
+length = 0.5
 step = 0.016666668
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -1291,7 +1245,7 @@ tracks/1/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 1,
-"values": [60]
+"values": [30]
 }
 tracks/2/type = "value"
 tracks/2/imported = false
@@ -1312,10 +1266,63 @@ tracks/3/path = NodePath("PlayerSprite:frame")
 tracks/3/interp = 1
 tracks/3/loop_wrap = true
 tracks/3/keys = {
-"times": PackedFloat32Array(0, 1),
+"times": PackedFloat32Array(0, 0.5),
 "transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": [360, 419]
+"values": [210, 239]
+}
+
+[sub_resource type="Animation" id="Animation_ck0hy"]
+resource_name = "throw_w"
+length = 0.5
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PlayerSprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("4_g3lhm")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("PlayerSprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [30]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("PlayerSprite:vframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [8]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("PlayerSprite:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [180, 209]
 }
 
 [sub_resource type="Animation" id="Animation_mq27t"]
@@ -1761,14 +1768,14 @@ _data = {
 &"slide_se": SubResource("Animation_pnvcq"),
 &"slide_sw": SubResource("Animation_minwf"),
 &"slide_w": SubResource("Animation_btcch"),
-&"throw_e": SubResource("Animation_i3i7k"),
-&"throw_n": SubResource("Animation_5qbdv"),
+&"throw_e": SubResource("Animation_2fpie"),
+&"throw_n": SubResource("Animation_i3i7k"),
 &"throw_ne": SubResource("Animation_m3vrt"),
-&"throw_nw": SubResource("Animation_wbbrj"),
+&"throw_nw": SubResource("Animation_5qbdv"),
 &"throw_s": SubResource("Animation_unwxu"),
-&"throw_se": SubResource("Animation_2fpie"),
-&"throw_sw": SubResource("Animation_ck0hy"),
-&"throw_w": SubResource("Animation_m1mwl"),
+&"throw_se": SubResource("Animation_wbbrj"),
+&"throw_sw": SubResource("Animation_m1mwl"),
+&"throw_w": SubResource("Animation_ck0hy"),
 &"walk_e": SubResource("Animation_mq27t"),
 &"walk_n": SubResource("Animation_kwk8g"),
 &"walk_ne": SubResource("Animation_2a181"),
@@ -1791,9 +1798,7 @@ vframes = 8
 metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=481244363]
-position = Vector2(0, 5)
 shape = SubResource("CircleShape2D_l3c03")
-metadata/_edit_lock_ = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=667597077]
 libraries/ = SubResource("AnimationLibrary_ux552")

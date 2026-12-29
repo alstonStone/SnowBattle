@@ -18,7 +18,7 @@ func _physics_process(delta: float) -> void:
 	position +=  direction * speed * delta
 
 func setup_snowball(d: Vector2,gp: Vector2) -> void:
-	direction = d
+	direction = d.normalized()
 	global_position = gp
 	set_facing(Direction.from_vector(direction))
 	
