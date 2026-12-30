@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cphqxmuulspyk" path="res://entities/spawners/snowman_spawner.tscn" id="4_fc0e3"]
 
 [node name="Game" type="Node2D" unique_id=916303497]
+y_sort_enabled = true
 script = ExtResource("1_feb5d")
 
 [node name="BasicLevel_ShrunkDown" parent="." unique_id=998676731 instance=ExtResource("1_e2o6t")]

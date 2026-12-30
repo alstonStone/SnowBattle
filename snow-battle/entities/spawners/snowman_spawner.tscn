@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://y6me26vttlkm" path="res://entities/spawners/snowman_spawner.gd" id="1_qsof7"]
 
 [node name="SnowmanSpawner" type="Node2D" unique_id=1603932710]
+y_sort_enabled = true
 script = ExtResource("1_qsof7")
 
 [node name="SpawnTimer" type="Timer" parent="." unique_id=1869297201]
