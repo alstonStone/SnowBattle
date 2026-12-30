@@ -929,12 +929,11 @@ _data = {
 radius = 24.020824
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_qsof7"]
-radius = 370.0216
-
-[sub_resource type="CircleShape2D" id="CircleShape2D_odwwk"]
-radius = 1000.0
+radius = 1188.1334
 
 [node name="Snowman" type="CharacterBody2D" unique_id=506060710]
+collision_layer = 4
+collision_mask = 7
 script = ExtResource("1_pntja")
 
 [node name="HealthComponent" parent="." unique_id=1321589786 instance=ExtResource("2_06msl")]
@@ -960,7 +959,7 @@ metadata/_edit_lock_ = true
 wait_time = 0.5
 one_shot = true
 
-[node name="WindmillAttackCooldown" type="Timer" parent="ActionTimers" unique_id=30412593]
+[node name="AttackCooldown" type="Timer" parent="ActionTimers" unique_id=30412593]
 wait_time = 3.0
 one_shot = true
 
@@ -977,13 +976,6 @@ collision_mask = 2
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AttackRanges/WindmillAttackRange" unique_id=1246888883]
 shape = SubResource("CircleShape2D_qsof7")
 
-[node name="ShootAttackRange" type="Area2D" parent="AttackRanges" unique_id=1087830668]
-collision_layer = 0
-collision_mask = 2
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackRanges/ShootAttackRange" unique_id=556508051]
-shape = SubResource("CircleShape2D_odwwk")
-
 [connection signal="timeout" from="ActionTimers/WindmillAttackTime" to="." method="windmill_attack_stop"]
-[connection signal="timeout" from="ActionTimers/WindmillAttackCooldown" to="." method="reset_attack_cooldown"]
+[connection signal="timeout" from="ActionTimers/AttackCooldown" to="." method="reset_attack_cooldown"]
 [connection signal="timeout" from="ActionTimers/AttackRangeCheck" to="." method="check_attack_ranges"]

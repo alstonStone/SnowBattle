@@ -7,33 +7,45 @@ const ACTION:= ["walk","windmill","shoot"]
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var windmill_attack_range: Area2D = $AttackRanges/WindmillAttackRange
-
 @onready var windmill_attack_time: Timer = $ActionTimers/WindmillAttackTime
-@onready var windmill_attack_cooldown: Timer = $ActionTimers/WindmillAttackCooldown
-
-
+@onready var attack_cooldown: Timer = $ActionTimers/AttackCooldown
+@onready var health_component: HealthComponent = $HealthComponent
 
 @export var speed := 100.0
 @export var walk_speed := 100
-@export var windmill_move_speed := 300
+@export var windmill_move_speed := 400
 @export var player: Player
 
 var can_attack: bool = true
 var moving_direction: Vector2
 var facing: Direction.Dir = Direction.Dir.S
+var max_health: int
+
+
+
+func setup(_max_health: int, _global_position: Vector2, _player: Player) -> void:
+	max_health = _max_health
+	global_position = _global_position
+	player = _player
+
+
+func _ready() -> void:
+	health_component.setup(max_health)
 
 
 
 func _physics_process(delta: float) -> void:
-	moving_direction = Vector2.from_angle(global_position.angle_to_point(player.global_position))
-	facing = Direction.from_vector(moving_direction)
+	if state == State.WALK:
+		moving_direction = Vector2.from_angle(global_position.angle_to_point(player.global_position))
+		facing = Direction.from_vector(moving_direction)
 	velocity = moving_direction * speed
 	update_animation()
 	move_and_slide()
 
+
+
 func update_animation() -> void:
 	animation_player.play("%s_%s" % [ACTION[state], Direction.SUFFIX[facing]])
-
 
 
 
@@ -47,22 +59,32 @@ func windmill_attack_start() -> void:
 	state = State.WINDMILL
 	can_attack = false
 	speed = windmill_move_speed
-	windmill_attack_cooldown.start()
+	attack_cooldown.start(randf_range(3,4))#tryng a random time to make snowmen attack at different rates
 	windmill_attack_time.start()
-	
+
+
+
 func windmill_attack_stop() -> void:
 	state = State.WALK
 	speed = walk_speed
+
 
 
 func reset_attack_cooldown() -> void:
 	can_attack = true
 
 
+
 func check_attack_ranges() -> void:
 	if can_attack:
 		for p: Player in windmill_attack_range.get_overlapping_bodies():
-			print(p)
 			windmill_attack_start()
-			pass
-	pass
+
+
+
+func take_damage(amount: int) -> void:
+	health_component.take_damage(amount)
+	if not health_component.is_alive():
+		queue_free()
+		
+	

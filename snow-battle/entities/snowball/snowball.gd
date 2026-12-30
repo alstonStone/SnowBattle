@@ -3,11 +3,11 @@ extends Area2D
 
 enum State {THROWN}
 const ACTION:= ["thrown"]
-
 var state = State.THROWN
 var facing: Direction.Dir = Direction.Dir.S
-@export var speed:= 400
 var direction := Vector2.DOWN
+@export var speed:= 400
+@export var damage: int = 1
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 
@@ -30,3 +30,9 @@ func set_facing(d: Direction.Dir) -> void:
 
 func update_animation() -> void:
 	animation_player.play("%s_%s" % [ACTION[state], Direction.SUFFIX[facing]])
+
+
+func _on_body_entered(body: Node2D) -> void:
+	if body is Snowman:
+		body.take_damage(damage)
+	queue_free()

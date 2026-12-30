@@ -1,15 +1,38 @@
 class_name SnowmanSpawner
 extends Node2D
 
-signal request_snowman_spawn(sm:Snowman)
-
-const SNOWMAN = preload("uid://cvmovx8v5ln4p")
+const SNOWMAN := preload("uid://cvmovx8v5ln4p")
 @export var player: Player
+var snowman_health: int = 5
+var min_spawn_time: float = 5
+var max_spawn_time: float = 10
+@onready var spawn_timer: Timer = $SpawnTimer
+
+
+
+func _ready() -> void:
+	#rest_spawn_timer()
+	pass
+
+
 
 func spawn() -> void:
 	var snowman: Snowman = SNOWMAN.instantiate() as Snowman
-	snowman.global_position = self.global_position
-	snowman.player = self.player
-	#request_snowman_spawn.emit(snowman)
+	snowman.setup(snowman_health,global_position,player)
 	add_child(snowman)
+	rest_spawn_timer()
+
+
+
+func get_random_spawn_time() -> float:
+	return randf_range(min_spawn_time,max_spawn_time)
+
+
+func rest_spawn_timer() -> void:
+	spawn_timer.start(get_random_spawn_time())
+
+
+func shrink_spawn_time() -> void:
+	min_spawn_time -= 0.5
+	max_spawn_time -= 0.5
 	
