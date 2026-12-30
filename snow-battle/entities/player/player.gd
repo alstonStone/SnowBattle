@@ -1,24 +1,32 @@
 class_name Player
 extends CharacterBody2D
 
-enum State {IDLE, WALK, SLIDE,THROW}
-const ACTION:= ["idle","walk","slide","throw"]
+enum State {IDLE, WALK, SLIDE,THROW,DIE}
+const ACTION:= ["idle","walk","slide","throw","die"]
 
 signal snowball_thrown(d:Direction.Dir, gp:Vector2)
 
+@export var max_health: int = 3
 @export var current_speed := 100.0
 @export var walk_speed := 200.0
 @export var slide_speed := 400.0
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var slide_timer: Timer = $ActionTimers/SlideTimer
 @onready var throw_timer: Timer = $ActionTimers/ThrowTimer
+@onready var hurt_cooldown: Timer = $ActionTimers/HurtCooldown
 @onready var attack_point: Marker2D = $AttackPoint
+@onready var health_component: HealthComponent = $HealthComponent
+@onready var player_hitbox: Area2D = $PlayerHitbox
 
 var state: State = State.IDLE
 var facing: Direction.Dir = Direction.Dir.S
 var last_direction: Direction.Dir = Direction.Dir.S
 var throw_vector: = Vector2.DOWN
+var can_be_hurt: bool = true
 
+
+func _ready() -> void:
+	health_component.setup(max_health)
 
 
 func _physics_process(delta: float) -> void:
@@ -86,3 +94,22 @@ func end_throw() -> void:
 
 func throw_snowball() -> void:
 	snowball_thrown.emit(throw_vector,attack_point.global_position)
+
+func enable_hurtbox() -> void:
+	can_be_hurt = true
+	player_hitbox.set_deferred("monitoring",true)
+
+func disable_hurtbox() -> void:
+	player_hitbox.set_deferred("monitoring",false)
+
+func _on_player_hitbox_body_entered(body: Node2D) -> void:
+	if can_be_hurt:
+		if body is Snowman:
+			disable_hurtbox()
+			health_component.take_damage(1)
+			if health_component.is_alive():
+				hurt_cooldown.start()
+			else:
+				state = State.DIE
+				current_speed = 0
+	pass # Replace with function body.

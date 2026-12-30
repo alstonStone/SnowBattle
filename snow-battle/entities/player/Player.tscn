@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bpkrif8solhw0"]
 
 [ext_resource type="Script" uid="uid://cicayb34k8o31" path="res://entities/player/player.gd" id="1_fkugw"]
+[ext_resource type="PackedScene" uid="uid://cxal1wdjvemlv" path="res://shared/components/health_component/health_component.tscn" id="2_4pwj0"]
 [ext_resource type="Texture2D" uid="uid://cjpvnh2h5m66l" path="res://entities/player/player_assets/Penguin_Walking_Idle_sheet.png" id="2_8fjmc"]
 [ext_resource type="Texture2D" uid="uid://cggckxckeu8al" path="res://entities/player/player_assets/Penguin_Slide_Slide_sheet.png" id="3_qiwj3"]
 [ext_resource type="Texture2D" uid="uid://e2pje688uu8m" path="res://entities/player/player_assets/Penguin_Throw_Throw_sheet.png" id="4_26q78"]
@@ -1786,13 +1787,20 @@ _data = {
 &"walk_w": SubResource("Animation_4fbvh")
 }
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_g3lhm"]
+radius = 17.0
+
 [node name="Player" type="CharacterBody2D" unique_id=1573592722]
 collision_layer = 2
 collision_mask = 5
+motion_mode = 1
 script = ExtResource("1_fkugw")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1748984821]
 metadata/_edit_lock_ = true
+
+[node name="HealthComponent" parent="." unique_id=1321589786 instance=ExtResource("2_4pwj0")]
+position = Vector2(0, -45)
 
 [node name="PlayerSprite" type="Sprite2D" parent="." unique_id=1863318424]
 texture = ExtResource("2_8fjmc")
@@ -1801,6 +1809,7 @@ metadata/_edit_lock_ = true
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=481244363]
 shape = SubResource("CircleShape2D_l3c03")
+metadata/_edit_lock_ = true
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=667597077]
 libraries/ = SubResource("AnimationLibrary_ux552")
@@ -1814,7 +1823,20 @@ one_shot = true
 wait_time = 0.5
 one_shot = true
 
+[node name="HurtCooldown" type="Timer" parent="ActionTimers" unique_id=335378203]
+wait_time = 2.0
+
 [node name="AttackPoint" type="Marker2D" parent="." unique_id=1416996647]
+
+[node name="PlayerHitbox" type="Area2D" parent="." unique_id=1278719247]
+collision_layer = 0
+collision_mask = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="PlayerHitbox" unique_id=1947520476]
+position = Vector2(0, -2)
+shape = SubResource("CircleShape2D_g3lhm")
 
 [connection signal="timeout" from="ActionTimers/SlideTimer" to="." method="end_slide"]
 [connection signal="timeout" from="ActionTimers/ThrowTimer" to="." method="end_throw"]
+[connection signal="timeout" from="ActionTimers/HurtCooldown" to="." method="enable_hurtbox"]
+[connection signal="body_entered" from="PlayerHitbox" to="." method="_on_player_hitbox_body_entered"]
