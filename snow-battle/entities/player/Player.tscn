@@ -1787,6 +1787,8 @@ _data = {
 }
 
 [node name="Player" type="CharacterBody2D" unique_id=1573592722]
+collision_layer = 2
+collision_mask = 5
 script = ExtResource("1_fkugw")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1748984821]

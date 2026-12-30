@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://dxawqmlevmpdd" path="res://entities/snowman/snowman_assets/Snowman_Walk_Walk_sheet.png" id="1_gxyy2"]
 [ext_resource type="Script" uid="uid://dji56rplyb2t5" path="res://entities/snowman/snowman.gd" id="1_pntja"]
 [ext_resource type="PackedScene" uid="uid://cxal1wdjvemlv" path="res://shared/components/health_component/health_component.tscn" id="2_06msl"]
+[ext_resource type="Texture2D" uid="uid://cb7d3ebpuwp4b" path="res://entities/snowman/snowman_assets/Snowman_Windmill_Windmill_sheet.png" id="4_odwwk"]
 
 [sub_resource type="Animation" id="Animation_pntja"]
 length = 0.001
@@ -479,6 +480,430 @@ tracks/3/keys = {
 "values": [360, 419]
 }
 
+[sub_resource type="Animation" id="Animation_ibynh"]
+resource_name = "windmill_e"
+length = 0.5000016927437857
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SnowmanSprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("4_odwwk")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SnowmanSprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [29]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SnowmanSprite:vframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SnowmanSprite:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.49682492),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [60, 89]
+}
+
+[sub_resource type="Animation" id="Animation_2hang"]
+resource_name = "windmill_n"
+length = 0.5000016927437857
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SnowmanSprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("4_odwwk")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SnowmanSprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [29]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SnowmanSprite:vframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SnowmanSprite:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.49682492),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [120, 149]
+}
+
+[sub_resource type="Animation" id="Animation_skbo1"]
+resource_name = "windmill_ne"
+length = 0.5000016927437857
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SnowmanSprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("4_odwwk")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SnowmanSprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [29]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SnowmanSprite:vframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SnowmanSprite:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.49682492),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [90, 119]
+}
+
+[sub_resource type="Animation" id="Animation_qwoiq"]
+resource_name = "windmill_nw"
+length = 0.5000016927437857
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SnowmanSprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("4_odwwk")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SnowmanSprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [29]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SnowmanSprite:vframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SnowmanSprite:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.49682492),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [150, 179]
+}
+
+[sub_resource type="Animation" id="Animation_266dw"]
+resource_name = "windmill_s"
+length = 0.5000016927437857
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SnowmanSprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("4_odwwk")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SnowmanSprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [29]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SnowmanSprite:vframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SnowmanSprite:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0, 29]
+}
+
+[sub_resource type="Animation" id="Animation_e8say"]
+resource_name = "windmill_se"
+length = 0.5000016927437857
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SnowmanSprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("4_odwwk")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SnowmanSprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [29]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SnowmanSprite:vframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SnowmanSprite:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.49682492),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [30, 59]
+}
+
+[sub_resource type="Animation" id="Animation_efrqd"]
+resource_name = "windmill_sw"
+length = 0.5000016927437857
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SnowmanSprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("4_odwwk")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SnowmanSprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [29]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SnowmanSprite:vframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SnowmanSprite:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [210, 239]
+}
+
+[sub_resource type="Animation" id="Animation_rcewk"]
+resource_name = "windmill_w"
+length = 0.5000016927437857
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SnowmanSprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("4_odwwk")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SnowmanSprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [29]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SnowmanSprite:vframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [9]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SnowmanSprite:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [180, 209]
+}
+
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_odwwk"]
 _data = {
 &"RESET": SubResource("Animation_pntja"),
@@ -489,11 +914,25 @@ _data = {
 &"walk_s": SubResource("Animation_06msl"),
 &"walk_se": SubResource("Animation_gxyy2"),
 &"walk_sw": SubResource("Animation_sb8nv"),
-&"walk_w": SubResource("Animation_y6geb")
+&"walk_w": SubResource("Animation_y6geb"),
+&"windmill_e": SubResource("Animation_ibynh"),
+&"windmill_n": SubResource("Animation_2hang"),
+&"windmill_ne": SubResource("Animation_skbo1"),
+&"windmill_nw": SubResource("Animation_qwoiq"),
+&"windmill_s": SubResource("Animation_266dw"),
+&"windmill_se": SubResource("Animation_e8say"),
+&"windmill_sw": SubResource("Animation_efrqd"),
+&"windmill_w": SubResource("Animation_rcewk")
 }
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_gxyy2"]
 radius = 24.020824
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qsof7"]
+radius = 370.0216
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_odwwk"]
+radius = 1000.0
 
 [node name="Snowman" type="CharacterBody2D" unique_id=506060710]
 script = ExtResource("1_pntja")
@@ -514,3 +953,37 @@ libraries/ = SubResource("AnimationLibrary_odwwk")
 position = Vector2(0, -10)
 shape = SubResource("CircleShape2D_gxyy2")
 metadata/_edit_lock_ = true
+
+[node name="ActionTimers" type="Node" parent="." unique_id=531275539]
+
+[node name="WindmillAttackTime" type="Timer" parent="ActionTimers" unique_id=897824629]
+wait_time = 0.5
+one_shot = true
+
+[node name="WindmillAttackCooldown" type="Timer" parent="ActionTimers" unique_id=30412593]
+wait_time = 3.0
+one_shot = true
+
+[node name="AttackRangeCheck" type="Timer" parent="ActionTimers" unique_id=1602034153]
+wait_time = 0.25
+autostart = true
+
+[node name="AttackRanges" type="Node" parent="." unique_id=2012333858]
+
+[node name="WindmillAttackRange" type="Area2D" parent="AttackRanges" unique_id=2089761328]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackRanges/WindmillAttackRange" unique_id=1246888883]
+shape = SubResource("CircleShape2D_qsof7")
+
+[node name="ShootAttackRange" type="Area2D" parent="AttackRanges" unique_id=1087830668]
+collision_layer = 0
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackRanges/ShootAttackRange" unique_id=556508051]
+shape = SubResource("CircleShape2D_odwwk")
+
+[connection signal="timeout" from="ActionTimers/WindmillAttackTime" to="." method="windmill_attack_stop"]
+[connection signal="timeout" from="ActionTimers/WindmillAttackCooldown" to="." method="reset_attack_cooldown"]
+[connection signal="timeout" from="ActionTimers/AttackRangeCheck" to="." method="check_attack_ranges"]

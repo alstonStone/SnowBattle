@@ -6,10 +6,19 @@ var state : State = State.WALK
 const ACTION:= ["walk","windmill","shoot"]
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
+@onready var windmill_attack_range: Area2D = $AttackRanges/WindmillAttackRange
+
+@onready var windmill_attack_time: Timer = $ActionTimers/WindmillAttackTime
+@onready var windmill_attack_cooldown: Timer = $ActionTimers/WindmillAttackCooldown
+
+
 
 @export var speed := 100.0
-@export var player: Player 
+@export var walk_speed := 100
+@export var windmill_move_speed := 300
+@export var player: Player
 
+var can_attack: bool = true
 var moving_direction: Vector2
 var facing: Direction.Dir = Direction.Dir.S
 
@@ -19,12 +28,41 @@ func _physics_process(delta: float) -> void:
 	moving_direction = Vector2.from_angle(global_position.angle_to_point(player.global_position))
 	facing = Direction.from_vector(moving_direction)
 	velocity = moving_direction * speed
-	print(str(ACTION[state]))
-	print(Direction.SUFFIX[facing])
 	update_animation()
 	move_and_slide()
 
-
-
 func update_animation() -> void:
 	animation_player.play("%s_%s" % [ACTION[state], Direction.SUFFIX[facing]])
+
+
+
+
+func attack() -> void:
+	windmill_attack_range.get_overlapping_bodies()
+	pass
+
+
+
+func windmill_attack_start() -> void:
+	state = State.WINDMILL
+	can_attack = false
+	speed = windmill_move_speed
+	windmill_attack_cooldown.start()
+	windmill_attack_time.start()
+	
+func windmill_attack_stop() -> void:
+	state = State.WALK
+	speed = walk_speed
+
+
+func reset_attack_cooldown() -> void:
+	can_attack = true
+
+
+func check_attack_ranges() -> void:
+	if can_attack:
+		for p: Player in windmill_attack_range.get_overlapping_bodies():
+			print(p)
+			windmill_attack_start()
+			pass
+	pass
