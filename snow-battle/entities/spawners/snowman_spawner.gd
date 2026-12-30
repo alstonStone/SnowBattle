@@ -1,6 +1,8 @@
 class_name SnowmanSpawner
 extends Node2D
 
+signal request_snowman_spawn(sm:Snowman)
+
 const SNOWMAN = preload("uid://cvmovx8v5ln4p")
 @export var player: Player
 
