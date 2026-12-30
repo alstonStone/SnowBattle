@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://dxawqmlevmpdd" path="res://entities/snowman/snowman_assets/Snowman_Walk_Walk_sheet.png" id="1_gxyy2"]
 [ext_resource type="Script" uid="uid://dji56rplyb2t5" path="res://entities/snowman/snowman.gd" id="1_pntja"]
+[ext_resource type="PackedScene" uid="uid://cxal1wdjvemlv" path="res://shared/components/health_component/health_component.tscn" id="2_06msl"]
 
 [sub_resource type="Animation" id="Animation_pntja"]
 length = 0.001
@@ -497,7 +498,11 @@ radius = 24.020824
 [node name="Snowman" type="CharacterBody2D" unique_id=506060710]
 script = ExtResource("1_pntja")
 
+[node name="HealthComponent" parent="." unique_id=1321589786 instance=ExtResource("2_06msl")]
+position = Vector2(0, -98)
+
 [node name="SnowmanSprite" type="Sprite2D" parent="." unique_id=1265969649]
+position = Vector2(0, -15)
 texture = ExtResource("1_gxyy2")
 hframes = 36
 vframes = 14
@@ -508,3 +513,4 @@ libraries/ = SubResource("AnimationLibrary_odwwk")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2053529]
 position = Vector2(0, -10)
 shape = SubResource("CircleShape2D_gxyy2")
+metadata/_edit_lock_ = true

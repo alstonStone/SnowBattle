@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cxal1wdjvemlv"]
+
+[ext_resource type="Script" uid="uid://c4uqk7yy2wgci" path="res://shared/components/health_component/health_component.gd" id="1_6xl2a"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_t2tvt"]
+bg_color = Color(0.515625, 0, 0.06826434, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tsl15"]
+bg_color = Color(0.0879232, 0.53125, 0.027135547, 1)
+
+[node name="HealthComponent" type="Node2D" unique_id=1321589786]
+script = ExtResource("1_6xl2a")
+
+[node name="HealthDisplay" type="ProgressBar" parent="." unique_id=1423071128]
+offset_left = -20.0
+offset_right = 20.0
+offset_bottom = 7.0
+theme_override_styles/background = SubResource("StyleBoxFlat_t2tvt")
+theme_override_styles/fill = SubResource("StyleBoxFlat_tsl15")
+value = 50.0
+show_percentage = false
