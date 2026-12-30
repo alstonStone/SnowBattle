@@ -8,5 +8,5 @@ texture_filter = 1
 sprite_frames = ExtResource("1")
 animation = &"Windmill_S"
 autoplay = "Windmill_S"
-offset = Vector2(0, -33)
+offset = Vector2(0, -0)
 script = ExtResource("2")

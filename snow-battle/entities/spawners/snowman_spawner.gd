@@ -1,0 +1,12 @@
+class_name SnowmanSpawner
+extends Node2D
+
+const SNOWMAN = preload("uid://cvmovx8v5ln4p")
+@export var player: Player
+
+func spawn() -> void:
+	var snowman: Snowman = SNOWMAN.instantiate() as Snowman
+	snowman.global_position = self.global_position
+	snowman.player = self.player
+	add_child(snowman)
+	

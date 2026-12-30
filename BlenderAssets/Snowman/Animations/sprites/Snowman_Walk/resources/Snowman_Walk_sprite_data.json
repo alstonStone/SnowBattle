@@ -41,17 +41,17 @@
     315.0
   ],
   "ground_scale_y": 0.866025,
-  "frame_width": 114,
-  "frame_height": 106,
+  "frame_width": 112,
+  "frame_height": 166,
   "offset": [
     0.0,
-    -32.0
+    -0.0
   ],
   "anchor_pixel": [
-    57,
-    85
+    56,
+    83
   ],
-  "pin_pixel_is_frame_center": false,
+  "pin_pixel_is_frame_center": true,
   "foot_collider": {
     "radius_x": 17.78,
     "radius_y": 15.4
@@ -70,8 +70,8 @@
       "loop": true,
       "loop_mode": "loop",
       "source": "Static Pose",
-      "frame_width": 114,
-      "frame_height": 106,
+      "frame_width": 112,
+      "frame_height": 166,
       "pages": [
         {
           "sheet": "Snowman_Walk_Idle_sheet.png",
@@ -87,25 +87,25 @@
     },
     "Walk": {
       "sheet": "Snowman_Walk_Walk_sheet.png",
-      "frames": 59,
-      "hframes": 35,
+      "frames": 60,
+      "hframes": 36,
       "vframes": 14,
-      "columns": 35,
+      "columns": 36,
       "rows": 14,
       "directions_per_row": 1,
       "frame_index": "direction * frames + frame",
       "fps": 60.0,
-      "loop": true,
-      "loop_mode": "loop",
+      "loop": false,
+      "loop_mode": "once",
       "source": "Scene Timeline",
-      "frame_width": 114,
-      "frame_height": 106,
+      "frame_width": 112,
+      "frame_height": 166,
       "pages": [
         {
           "sheet": "Snowman_Walk_Walk_sheet.png",
           "first_direction": 0,
           "direction_count": 8,
-          "hframes": 35,
+          "hframes": 36,
           "vframes": 14
         }
       ],
@@ -122,12 +122,12 @@
   },
   "made_from": "Snowman/Animations/Snowman_Walk.blend",
   "files": {
-    "resources/Snowman_Walk_Idle_sheet.png": "b4403c28bc646e9644fd7eeefefe31e721faedbd",
-    "resources/Snowman_Walk_Idle_normal_sheet.png": "54790ad2bd280e03fcb2596053ddca4c58e8b4ef",
-    "resources/Snowman_Walk_Walk_sheet.png": "e9a33a1381b6f5a78d172f2c1dc356f058b17f40",
-    "resources/Snowman_Walk_Walk_normal_sheet.png": "4b2cb4eb36f71413eda74e011c18012e6fb5b191",
+    "resources/Snowman_Walk_Idle_sheet.png": "7034d6bae506b63c03d3e004a51e2fd8089431e3",
+    "resources/Snowman_Walk_Idle_normal_sheet.png": "32dcd76fa5dd9f9b4214d0ac668e2d5085e81165",
+    "resources/Snowman_Walk_Walk_sheet.png": "3b6bc7dec8954d54a2c167cbd46b4d011a70f34b",
+    "resources/Snowman_Walk_Walk_normal_sheet.png": "09ac2bd95d2e4e7d8a2dd62b8fe6cad797235dc1",
     "resources/Snowman_Walk.gd": "283aedd2c4b2e163b2ebad064dff878e89c5eedd",
-    "resources/Snowman_Walk_frames.tres": "74d01f5252935e0f120fcf0f7d4c3b9af456773f",
-    "Snowman_Walk.tscn": "be548866fb22f9a08f65c821636cae3eac91c480"
+    "resources/Snowman_Walk_frames.tres": "41a894fef09b2248924358c209d8072cbf0aa6cc",
+    "Snowman_Walk.tscn": "13b2652bf934f775e05ad34a090bb3af25d2ac74"
   }
 }

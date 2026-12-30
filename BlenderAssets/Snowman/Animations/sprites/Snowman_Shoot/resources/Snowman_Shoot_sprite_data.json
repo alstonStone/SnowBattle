@@ -42,16 +42,16 @@
   ],
   "ground_scale_y": 0.866025,
   "frame_width": 114,
-  "frame_height": 106,
+  "frame_height": 168,
   "offset": [
     0.0,
-    -32.0
+    -0.0
   ],
   "anchor_pixel": [
     57,
-    85
+    84
   ],
-  "pin_pixel_is_frame_center": false,
+  "pin_pixel_is_frame_center": true,
   "foot_collider": {
     "radius_x": 17.78,
     "radius_y": 15.4
@@ -71,7 +71,7 @@
       "loop_mode": "loop",
       "source": "Scene Timeline",
       "frame_width": 114,
-      "frame_height": 106,
+      "frame_height": 168,
       "pages": [
         {
           "sheet": "Snowman_Shoot_Shoot_sheet.png",
@@ -94,10 +94,10 @@
   },
   "made_from": "Snowman/Animations/Snowman_Shoot.blend",
   "files": {
-    "resources/Snowman_Shoot_Shoot_sheet.png": "9f89b4b8e74e28cc8cb699691263121f16465a71",
-    "resources/Snowman_Shoot_Shoot_normal_sheet.png": "9a9ef417c3dd97ee58094a49466a07410957a2a5",
+    "resources/Snowman_Shoot_Shoot_sheet.png": "99db21a3ab413698e83dd4f29c858484817bc694",
+    "resources/Snowman_Shoot_Shoot_normal_sheet.png": "c9d8d352bf2491b0a3390796fd944350d9fc077e",
     "resources/Snowman_Shoot.gd": "6cdbed7ca1923d8cb0785b1fe778c3e9415ac0fc",
-    "resources/Snowman_Shoot_frames.tres": "7685005ca5f803af1b7720e59e8d9e83a5e70329",
-    "Snowman_Shoot.tscn": "82396fc03f324f898961ea899090f6069a30d7bc"
+    "resources/Snowman_Shoot_frames.tres": "10ce7ef7a817830b538a11bafc01d53d0d023fde",
+    "Snowman_Shoot.tscn": "89cec5eda8659c6cb941eef35259138dd0859c96"
   }
 }

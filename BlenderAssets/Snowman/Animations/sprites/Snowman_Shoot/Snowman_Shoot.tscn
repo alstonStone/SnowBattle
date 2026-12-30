@@ -8,5 +8,5 @@ texture_filter = 1
 sprite_frames = ExtResource("1")
 animation = &"Shoot_S"
 autoplay = "Shoot_S"
-offset = Vector2(0, -32)
+offset = Vector2(0, -0)
 script = ExtResource("2")

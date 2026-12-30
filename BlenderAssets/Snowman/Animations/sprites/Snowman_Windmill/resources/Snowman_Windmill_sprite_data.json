@@ -41,17 +41,17 @@
     315.0
   ],
   "ground_scale_y": 0.866025,
-  "frame_width": 138,
-  "frame_height": 124,
+  "frame_width": 140,
+  "frame_height": 192,
   "offset": [
     0.0,
-    -33.0
+    -0.0
   ],
   "anchor_pixel": [
-    69,
-    95
+    70,
+    96
   ],
-  "pin_pixel_is_frame_center": false,
+  "pin_pixel_is_frame_center": true,
   "foot_collider": {
     "radius_x": 17.78,
     "radius_y": 15.4
@@ -70,8 +70,8 @@
       "loop": true,
       "loop_mode": "loop",
       "source": "Scene Timeline",
-      "frame_width": 138,
-      "frame_height": 124,
+      "frame_width": 140,
+      "frame_height": 192,
       "pages": [
         {
           "sheet": "Snowman_Windmill_Windmill_sheet.png",
@@ -94,10 +94,10 @@
   },
   "made_from": "Snowman/Animations/Snowman_Windmill.blend",
   "files": {
-    "resources/Snowman_Windmill_Windmill_sheet.png": "c83e88192aa66bef79989ff77deed6a21332e729",
-    "resources/Snowman_Windmill_Windmill_normal_sheet.png": "e72c26c3548a0a0dc7cd57deadd65410134f2b52",
+    "resources/Snowman_Windmill_Windmill_sheet.png": "0db2686195784c9ffcc8792e40b1d8f8dab472e2",
+    "resources/Snowman_Windmill_Windmill_normal_sheet.png": "1279edf8d760d03b56d2e30bbb67a9162fad8268",
     "resources/Snowman_Windmill.gd": "7fbbe5b58910957371367e66520a73606e864ef6",
-    "resources/Snowman_Windmill_frames.tres": "1511b231fe4eb99b6f315bdde7401532a49ddbb1",
-    "Snowman_Windmill.tscn": "27a22f383b520080bcbc8b52cc0b8ca00fc56b0d"
+    "resources/Snowman_Windmill_frames.tres": "73ce04fa26821148a15c6a34fe3dc9f97e6d778a",
+    "Snowman_Windmill.tscn": "fd146fd3d8c93157c6ca76f10289e84e66510e05"
   }
 }

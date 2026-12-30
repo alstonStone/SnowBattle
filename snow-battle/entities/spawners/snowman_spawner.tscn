@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://cphqxmuulspyk"]
+
+[ext_resource type="Script" uid="uid://y6me26vttlkm" path="res://entities/spawners/snowman_spawner.gd" id="1_qsof7"]
+
+[node name="SnowmanSpawner" type="Node2D" unique_id=1603932710]
+script = ExtResource("1_qsof7")
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=1869297201]
+wait_time = 2.0
+autostart = true
+
+[connection signal="timeout" from="SpawnTimer" to="." method="spawn"]

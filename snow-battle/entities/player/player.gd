@@ -7,7 +7,7 @@ const ACTION:= ["idle","walk","slide","throw"]
 signal snowball_thrown(d:Direction.Dir, gp:Vector2)
 
 @export var current_speed := 100.0
-@export var walk_speed := 100.0
+@export var walk_speed := 200.0
 @export var slide_speed := 400.0
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var slide_timer: Timer = $ActionTimers/SlideTimer
