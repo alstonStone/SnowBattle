@@ -35,4 +35,4 @@ func update_animation() -> void:
 func _on_body_entered(body: Node2D) -> void:
 	if body is Snowman:
 		body.take_damage(damage)
-	queue_free()
+		animation_player.play("die")

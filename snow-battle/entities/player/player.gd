@@ -5,6 +5,7 @@ enum State {IDLE, WALK, SLIDE,THROW,DIE}
 const ACTION:= ["idle","walk","slide","throw","die"]
 
 signal snowball_thrown(d:Direction.Dir, gp:Vector2)
+signal game_over
 
 @export var max_health: int = 3
 @export var current_speed := 100.0
@@ -119,9 +120,14 @@ func die() -> void:
 	stop_all_timers()
 	state = State.DIE
 	current_speed = 0
+	animation_player.play("die")
 
 
 func stop_all_timers() -> void:
 	slide_timer.stop()
 	throw_timer.stop()
 	hurt_cooldown.stop()
+
+func end_the_game() -> void:
+	self.visible = false
+	game_over.emit()

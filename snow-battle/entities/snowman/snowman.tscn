@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://dxawqmlevmpdd" path="res://entities/snowman/snowman_assets/Snowman_Walk_Walk_sheet.png" id="1_gxyy2"]
 [ext_resource type="Script" uid="uid://dji56rplyb2t5" path="res://entities/snowman/snowman.gd" id="1_pntja"]
 [ext_resource type="PackedScene" uid="uid://cxal1wdjvemlv" path="res://shared/components/health_component/health_component.tscn" id="2_06msl"]
+[ext_resource type="Texture2D" uid="uid://cim3gedpt4ivp" path="res://shared/shared_assets/explosion-frost-64.png" id="4_b1511"]
 [ext_resource type="Texture2D" uid="uid://cb7d3ebpuwp4b" path="res://entities/snowman/snowman_assets/Snowman_Windmill_Windmill_sheet.png" id="4_odwwk"]
 
 [sub_resource type="Animation" id="Animation_pntja"]
@@ -54,6 +55,73 @@ tracks/3/keys = {
 "transitions": PackedFloat32Array(1),
 "update": 1,
 "values": [0]
+}
+
+[sub_resource type="Animation" id="Animation_q6t0b"]
+resource_name = "die"
+length = 0.20000167709756642
+step = 0.016666668
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SnowmanSprite:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("4_b1511")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SnowmanSprite:hframes")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [12]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SnowmanSprite:vframes")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [1]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("SnowmanSprite:frame")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.016666668, 0.033333335, 0.050000004, 0.06666667, 0.083333336, 0.10000001, 0.116666675, 0.13333334, 0.15, 0.16666667, 0.18333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+}
+tracks/4/type = "method"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath(".")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.18333334),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"queue_free"
+}]
 }
 
 [sub_resource type="Animation" id="Animation_odwwk"]
@@ -907,6 +975,7 @@ tracks/3/keys = {
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_odwwk"]
 _data = {
 &"RESET": SubResource("Animation_pntja"),
+&"die": SubResource("Animation_q6t0b"),
 &"walk_e": SubResource("Animation_odwwk"),
 &"walk_n": SubResource("Animation_3mt5n"),
 &"walk_ne": SubResource("Animation_b1511"),

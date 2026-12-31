@@ -1,14 +1,15 @@
 class_name Snowman
 extends CharacterBody2D
 
-enum State {WALK,WINDMILL,SHOOT}
+enum State {WALK,WINDMILL,SHOOT,DIE}
 var state : State = State.WALK
-const ACTION:= ["walk","windmill","shoot"]
+const ACTION:= ["walk","windmill","shoot","die"]
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var windmill_attack_range: Area2D = $AttackRanges/WindmillAttackRange
 @onready var windmill_attack_time: Timer = $ActionTimers/WindmillAttackTime
 @onready var attack_cooldown: Timer = $ActionTimers/AttackCooldown
+@onready var attack_range_check: Timer = $ActionTimers/AttackRangeCheck
 @onready var health_component: HealthComponent = $HealthComponent
 
 @export var speed := 100.0
@@ -35,13 +36,15 @@ func _ready() -> void:
 
 
 func _physics_process(delta: float) -> void:
-	if state == State.WALK:
-		moving_direction = Vector2.from_angle(global_position.angle_to_point(player.global_position))
-		facing = Direction.from_vector(moving_direction)
-	velocity = moving_direction * speed
-	update_animation()
-	move_and_slide()
-
+	if state != State.DIE:
+		if state == State.WALK:
+			moving_direction = Vector2.from_angle(global_position.angle_to_point(player.global_position))
+			facing = Direction.from_vector(moving_direction)
+		velocity = moving_direction * speed
+		update_animation()
+		move_and_slide()
+	else:
+		animation_player.play("die")
 
 
 func update_animation() -> void:
@@ -85,6 +88,17 @@ func check_attack_ranges() -> void:
 func take_damage(amount: int) -> void:
 	health_component.take_damage(amount)
 	if not health_component.is_alive():
-		queue_free()
+		die()
 		
+	
+func die() -> void:
+	stop_all_timers()
+	speed = 0
+	state = State.DIE
+	
+
+func stop_all_timers() -> void:
+	windmill_attack_time.stop()
+	attack_cooldown.stop()
+	attack_range_check.stop()
 	

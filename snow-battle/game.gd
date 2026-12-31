@@ -2,6 +2,7 @@ extends Node2D
 
 
 const SNOWBALL = preload("uid://dj0c43htrthvk")
+var score: int = 0
 
 
 func create_thrown_snowball(d: Vector2, gp: Vector2) -> void:

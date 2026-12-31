@@ -3,7 +3,7 @@ extends Node2D
 
 const SNOWMAN := preload("uid://cvmovx8v5ln4p")
 @export var player: Player
-var snowman_health: int = 5
+var snowman_health: int = 3
 var min_spawn_time: float = 5
 var max_spawn_time: float = 10
 @onready var spawn_timer: Timer = $SpawnTimer
