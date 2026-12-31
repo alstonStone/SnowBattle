@@ -30,8 +30,9 @@ func _ready() -> void:
 
 
 func _physics_process(delta: float) -> void:
-	var input_direction = Input.get_vector("move_left","move_right","move_up","move_down")
-	move(input_direction)
+	if state != State.DIE:
+		var input_direction = Input.get_vector("move_left","move_right","move_up","move_down")
+		move(input_direction)
 
 
 
@@ -110,6 +111,17 @@ func _on_player_hitbox_body_entered(body: Node2D) -> void:
 			if health_component.is_alive():
 				hurt_cooldown.start()
 			else:
-				state = State.DIE
-				current_speed = 0
-	pass # Replace with function body.
+				die()
+
+
+
+func die() -> void:
+	stop_all_timers()
+	state = State.DIE
+	current_speed = 0
+
+
+func stop_all_timers() -> void:
+	slide_timer.stop()
+	throw_timer.stop()
+	hurt_cooldown.stop()

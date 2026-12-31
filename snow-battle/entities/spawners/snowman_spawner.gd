@@ -33,6 +33,6 @@ func rest_spawn_timer() -> void:
 
 
 func shrink_spawn_time() -> void:
-	min_spawn_time -= 0.5
-	max_spawn_time -= 0.5
+	min_spawn_time -= 0.75
+	max_spawn_time -= 0.75
 	
