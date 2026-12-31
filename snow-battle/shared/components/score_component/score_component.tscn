@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://bqeko6a0sec16"]
+
+[ext_resource type="Script" uid="uid://bpfqab7x2coor" path="res://shared/components/score_component/score_component.gd" id="1_5rewo"]
+
+[node name="ScoreComponent" type="Control" unique_id=1757786920]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5rewo")
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=2127443702]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 32
+text = "Score: "

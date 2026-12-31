@@ -5,6 +5,8 @@ enum State {WALK,WINDMILL,SHOOT,DIE}
 var state : State = State.WALK
 const ACTION:= ["walk","windmill","shoot","die"]
 
+signal killed(value: int)
+
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 @onready var windmill_attack_range: Area2D = $AttackRanges/WindmillAttackRange
 @onready var windmill_attack_time: Timer = $ActionTimers/WindmillAttackTime
@@ -16,6 +18,7 @@ const ACTION:= ["walk","windmill","shoot","die"]
 @export var walk_speed := 100
 @export var windmill_move_speed := 400
 @export var player: Player
+@export var kill_reward: int = 10
 
 var can_attack: bool = true
 var moving_direction: Vector2
@@ -92,6 +95,7 @@ func take_damage(amount: int) -> void:
 		
 	
 func die() -> void:
+	killed.emit(kill_reward)
 	stop_all_timers()
 	speed = 0
 	state = State.DIE

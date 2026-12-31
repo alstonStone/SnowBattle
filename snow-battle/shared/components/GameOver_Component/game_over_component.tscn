@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dglv6xah0qlsu"]
+
+[node name="GameOver_Component" type="Control" unique_id=122480028]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(1.0015924, 0.9943343)

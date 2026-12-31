@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" path="res://BasicLevel_ShrunkDown/BasicLevel_ShrunkDown.tscn" id="1_e2o6t"]
 [ext_resource type="Script" uid="uid://cno5vo234tfgi" path="res://game.gd" id="1_feb5d"]
 [ext_resource type="PackedScene" uid="uid://bpkrif8solhw0" path="res://entities/player/Player.tscn" id="2_feb5d"]
+[ext_resource type="PackedScene" uid="uid://bqeko6a0sec16" path="res://shared/components/score_component/score_component.tscn" id="4_7jktm"]
 [ext_resource type="PackedScene" uid="uid://cphqxmuulspyk" path="res://entities/spawners/snowman_spawner/snowman_spawner.tscn" id="4_fc0e3"]
 
 [node name="Game" type="Node2D" unique_id=916303497]
@@ -14,12 +15,20 @@ script = ExtResource("1_feb5d")
 [node name="Player" parent="." unique_id=1573592722 instance=ExtResource("2_feb5d")]
 position = Vector2(-2, 8)
 
+[node name="ScoreComponent" parent="Player" unique_id=1757786920 instance=ExtResource("4_7jktm")]
+offset_left = -617.0
+offset_top = -340.0
+offset_right = -617.0
+offset_bottom = -340.0
+
 [node name="SnowmanSpawner" parent="." unique_id=1603932710 node_paths=PackedStringArray("player") instance=ExtResource("4_fc0e3")]
 position = Vector2(350, -389)
 player = NodePath("../Player")
 
-[node name="SnowmanSpawner3" parent="." unique_id=1728129568 node_paths=PackedStringArray("player") instance=ExtResource("4_fc0e3")]
+[node name="SnowmanSpawner2" parent="." unique_id=1728129568 node_paths=PackedStringArray("player") instance=ExtResource("4_fc0e3")]
 position = Vector2(-370, -388)
 player = NodePath("../Player")
 
 [connection signal="snowball_thrown" from="Player" to="." method="create_thrown_snowball"]
+[connection signal="snowman_killed" from="SnowmanSpawner" to="." method="add_to_score"]
+[connection signal="snowman_killed" from="SnowmanSpawner2" to="." method="add_to_score"]

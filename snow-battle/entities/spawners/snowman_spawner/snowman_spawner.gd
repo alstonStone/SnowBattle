@@ -1,8 +1,12 @@
 class_name SnowmanSpawner
 extends Node2D
 
+signal snowman_killed(reward: int)
+
 const SNOWMAN := preload("uid://cvmovx8v5ln4p")
+
 @export var player: Player
+
 var snowman_health: int = 3
 var min_spawn_time: float = 5
 var max_spawn_time: float = 10
@@ -20,6 +24,7 @@ func _ready() -> void:
 func spawn() -> void:
 	var snowman: Snowman = SNOWMAN.instantiate() as Snowman
 	snowman.setup(snowman_health,spawn_location.position,player)
+	snowman.killed.connect(snowman_has_been_killed)
 	add_child(snowman)
 	rest_spawn_timer()
 
@@ -37,3 +42,7 @@ func shrink_spawn_time() -> void:
 	min_spawn_time -= 0.5
 	max_spawn_time -= 0.5
 	
+
+
+func snowman_has_been_killed(reward: int) -> void:
+	snowman_killed.emit(reward)
