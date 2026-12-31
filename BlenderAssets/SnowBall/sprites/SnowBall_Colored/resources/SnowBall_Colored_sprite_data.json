@@ -42,16 +42,16 @@
   ],
   "ground_scale_y": 0.866025,
   "frame_width": 26,
-  "frame_height": 30,
+  "frame_height": 36,
   "offset": [
     0.0,
-    -3.0
+    -0.0
   ],
   "anchor_pixel": [
     13,
     18
   ],
-  "pin_pixel_is_frame_center": false,
+  "pin_pixel_is_frame_center": true,
   "foot_collider": {
     "radius_x": 3.95,
     "radius_y": 3.42
@@ -71,7 +71,7 @@
       "loop_mode": "loop",
       "source": "Static Pose",
       "frame_width": 26,
-      "frame_height": 30,
+      "frame_height": 36,
       "pages": [
         {
           "sheet": "SnowBall_Colored_Idle_sheet.png",
@@ -99,7 +99,7 @@
       "loop_mode": "loop",
       "source": "Thrown",
       "frame_width": 26,
-      "frame_height": 30,
+      "frame_height": 36,
       "pages": [
         {
           "sheet": "SnowBall_Colored_Thrown_sheet.png",
@@ -122,12 +122,12 @@
   },
   "made_from": "SnowBall/SnowBall_Colored.blend",
   "files": {
-    "resources/SnowBall_Colored_Idle_sheet.png": "c4dcbcc86c25539cfff61d74de8d4855262e0930",
-    "resources/SnowBall_Colored_Idle_normal_sheet.png": "84ab21725d4a7e5b353cf3a362e2e7e7a1dd559e",
-    "resources/SnowBall_Colored_Thrown_sheet.png": "55e96ea5c6774af11f5207bcacbb46c43c304ab0",
-    "resources/SnowBall_Colored_Thrown_normal_sheet.png": "238b1aca9f0a181be6bf2079e0df34f079995e3b",
+    "resources/SnowBall_Colored_Idle_sheet.png": "4e02933a204926f70b9ee228d35cd8bb368b2dab",
+    "resources/SnowBall_Colored_Idle_normal_sheet.png": "116cccddfd19654a514cad8683d1684a4eb35be6",
+    "resources/SnowBall_Colored_Thrown_sheet.png": "40feb73cd1ef7d39d8e5f58d5ebac53618c40b5a",
+    "resources/SnowBall_Colored_Thrown_normal_sheet.png": "7d44ca51051ab2a95d788b99ca2237509fec207f",
     "resources/SnowBall_Colored.gd": "150e80258c3348893f530cddf69acbb80b3dcf82",
-    "resources/SnowBall_Colored_frames.tres": "c73d6a7c41c6729e72644ba22792e0cdc7f9390d",
-    "SnowBall_Colored.tscn": "34641c6e20732b83a0f6ba2ebba603fb81df903d"
+    "resources/SnowBall_Colored_frames.tres": "57743b327b553b9c836fef95038935384ebec9f5",
+    "SnowBall_Colored.tscn": "97dfd9ccd07031cdbfcca6c4b54860489d360cb1"
   }
 }

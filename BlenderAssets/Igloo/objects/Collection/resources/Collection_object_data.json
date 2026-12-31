@@ -1,0 +1,86 @@
+{
+  "format": "studio_object",
+  "version": 1,
+  "tool": "Studio Tools 3.5",
+  "name": "Collection",
+  "pixels_per_meter": 64.0,
+  "frame_width": 104,
+  "frame_height": 108,
+  "offset": [
+    0.0,
+    2.0
+  ],
+  "views": [
+    {
+      "name": "S",
+      "angle": 0.0,
+      "picture": "Collection.png",
+      "hframes": 1,
+      "vframes": 1,
+      "frame": 0,
+      "collision": [
+        [
+          -50,
+          -9
+        ],
+        [
+          -39,
+          -32
+        ],
+        [
+          -16,
+          -48
+        ],
+        [
+          0,
+          -51
+        ],
+        [
+          16,
+          -48
+        ],
+        [
+          39,
+          -32
+        ],
+        [
+          50,
+          -9
+        ],
+        [
+          50,
+          9
+        ],
+        [
+          27,
+          54
+        ],
+        [
+          -27,
+          54
+        ],
+        [
+          -47,
+          17
+        ],
+        [
+          -50,
+          9
+        ]
+      ],
+      "normal": "Collection_normal.png"
+    }
+  ],
+  "godot": {
+    "scenes": [
+      "Collection.tscn"
+    ],
+    "team_choice": false
+  },
+  "made_from": "Igloo/Igloo_Base_Model1.blend",
+  "files": {
+    "resources/Collection.png": "b6b81c895f3a0a5c79810e4e339585e917bb88f5",
+    "resources/Collection_normal.png": "ec1aba5dfa2b828de134c5908facb8951a1ba6bb",
+    "Collection.tscn": "d8fda9570af120ca881e3f7e3659c379f562d39f"
+  }
+}

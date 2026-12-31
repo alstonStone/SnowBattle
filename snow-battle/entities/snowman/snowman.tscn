@@ -59,7 +59,7 @@ tracks/3/keys = {
 
 [sub_resource type="Animation" id="Animation_q6t0b"]
 resource_name = "die"
-length = 0.20000167709756642
+length = 0.2000016770975664
 step = 0.016666668
 tracks/0/type = "value"
 tracks/0/imported = false
@@ -1028,10 +1028,12 @@ metadata/_edit_lock_ = true
 [node name="WindmillAttackTime" type="Timer" parent="ActionTimers" unique_id=897824629]
 wait_time = 0.5
 one_shot = true
+autostart = true
 
 [node name="AttackCooldown" type="Timer" parent="ActionTimers" unique_id=30412593]
 wait_time = 3.0
 one_shot = true
+autostart = true
 
 [node name="AttackRangeCheck" type="Timer" parent="ActionTimers" unique_id=1602034153]
 wait_time = 0.25

@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://cphqxmuulspyk"]
+
+[ext_resource type="Script" uid="uid://y6me26vttlkm" path="res://entities/spawners/snowman_spawner/snowman_spawner.gd" id="1_wc6t4"]
+[ext_resource type="Texture2D" uid="uid://beqwn0eranngw" path="res://entities/spawners/snowman_spawner/snowman_spawner_assets/Igloo.png" id="2_almlw"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qsof7"]
+radius = 60.00833
+
+[node name="SnowmanSpawner" type="Node2D" unique_id=1603932710]
+y_sort_enabled = true
+script = ExtResource("1_wc6t4")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1821059262]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=239241256]
+shape = SubResource("CircleShape2D_qsof7")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1469893362]
+texture = ExtResource("2_almlw")
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=1869297201]
+wait_time = 2.0
+one_shot = true
+autostart = true
+
+[node name="SpawnLocation" type="Marker2D" parent="." unique_id=837215541]
+position = Vector2(0, 82)
+
+[connection signal="timeout" from="SpawnTimer" to="." method="spawn"]

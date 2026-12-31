@@ -1,0 +1,22 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="resources/Collection.png" id="1"]
+[ext_resource type="Texture2D" path="resources/Collection_normal.png" id="2"]
+
+[sub_resource type="CanvasTexture" id="s1"]
+diffuse_texture = ExtResource("1")
+normal_texture = ExtResource("2")
+
+
+[node name="Collection" type="StaticBody2D"]
+texture_filter = 1
+
+[node name="Picture" type="Sprite2D" parent="."]
+texture = SubResource("s1")
+offset = Vector2(0, 2)
+hframes = 1
+vframes = 1
+frame = 0
+
+[node name="Collision" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(-50, -9, -39, -32, -16, -48, 0, -51, 16, -48, 39, -32, 50, -9, 50, 9, 27, 54, -27, 54, -47, 17, -50, 9)

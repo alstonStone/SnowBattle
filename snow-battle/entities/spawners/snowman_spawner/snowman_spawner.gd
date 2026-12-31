@@ -7,18 +7,19 @@ var snowman_health: int = 3
 var min_spawn_time: float = 5
 var max_spawn_time: float = 10
 @onready var spawn_timer: Timer = $SpawnTimer
+@onready var spawn_location: Marker2D = $SpawnLocation
 
 
 
 func _ready() -> void:
-	#rest_spawn_timer()
+	rest_spawn_timer()
 	pass
 
 
 
 func spawn() -> void:
 	var snowman: Snowman = SNOWMAN.instantiate() as Snowman
-	snowman.setup(snowman_health,global_position,player)
+	snowman.setup(snowman_health,spawn_location.position,player)
 	add_child(snowman)
 	rest_spawn_timer()
 
@@ -33,6 +34,6 @@ func rest_spawn_timer() -> void:
 
 
 func shrink_spawn_time() -> void:
-	min_spawn_time -= 0.75
-	max_spawn_time -= 0.75
+	min_spawn_time -= 0.5
+	max_spawn_time -= 0.5
 	
