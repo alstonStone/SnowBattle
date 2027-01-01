@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://boj0ttu5xt11l"]
+
+[ext_resource type="Script" uid="uid://brsji5237yxoa" path="res://shared/components/UI/button/button.gd" id="1_7i031"]
+[ext_resource type="Texture2D" uid="uid://vi3ocrt4lpvl" path="res://shared/components/UI/button/button_assets/Button_Up.png" id="2_nytib"]
+
+[node name="Button" type="Control" unique_id=1642706912]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7i031")
+
+[node name="Button" type="Button" parent="." unique_id=666098670]
+layout_mode = 0
+offset_left = -126.0
+offset_top = -30.0
+offset_right = 126.0
+offset_bottom = 30.0
+
+[node name="ButtonSprite" type="Sprite2D" parent="." unique_id=1206495369]
+texture = ExtResource("2_nytib")
+
+[node name="Label" type="Label" parent="." unique_id=265736204]
+layout_mode = 0
+offset_left = -101.0
+offset_top = -18.0
+offset_right = 100.0
+offset_bottom = 17.0
+text = "Button Text"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="button_down" from="Button" to="." method="_on_button_button_down"]
+[connection signal="button_up" from="Button" to="." method="_on_button_button_up"]

@@ -1,0 +1,14 @@
+{
+  "format": "studio_icons",
+  "version": 1,
+  "tool": "Studio Tools 3.5",
+  "icons": {
+    "Collection": {
+      "picture": "Collection.png",
+      "made_from": "UI/PopUpWindow/PopUpWindow.blend"
+    }
+  },
+  "files": {
+    "Collection.png": "473d847812b582b0add95c59f45c1d332e886fb3"
+  }
+}

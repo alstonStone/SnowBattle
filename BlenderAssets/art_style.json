@@ -282,7 +282,7 @@
       "save_frames": false,
       "save_gif": true,
       "folder_automatic": true,
-      "folder": "Snowman/Animations/sprites",
+      "folder": "UI/Buttons/sprites",
       "res_folder": "res://sprites"
     },
     "object_studio": {
@@ -300,22 +300,22 @@
       "shadow_strength": 0.4,
       "look": "",
       "folder_automatic": true,
-      "folder": "Snowman/Animations/objects",
+      "folder": "UI/Buttons/objects",
       "res_folder": "res://objects"
     },
     "icon_studio": {
       "split": "COLLECTION",
-      "size_choice": "64",
+      "size_choice": "256",
       "size_custom": 80,
       "fit": "FIT",
-      "turn": 30.0,
-      "tilt": 25.0,
+      "turn": 0.0,
+      "tilt": 0.0,
       "border": 2,
       "save_normal": false,
       "save_teams": false,
       "look": "",
       "folder_automatic": true,
-      "folder": "Snowman/Animations/icons"
+      "folder": "UI/Buttons/icons"
     },
     "map_studio": {
       "turn": 0.0,
@@ -337,7 +337,7 @@
       "spin_frames": false,
       "look": "",
       "folder_automatic": true,
-      "folder": "Snowman/Animations/maps",
+      "folder": "UI/Buttons/maps",
       "res_folder": "res://maps",
       "floor_edge": true
     },
@@ -351,7 +351,7 @@
       "save_normal": true,
       "look": "",
       "folder_automatic": true,
-      "folder": "Snowman/Animations/buildings",
+      "folder": "UI/Buttons/buildings",
       "res_folder": "res://buildings"
     },
     "effect_studio": {
@@ -365,7 +365,7 @@
       "save_frames": false,
       "look": "",
       "folder_automatic": true,
-      "folder": "Snowman/Animations/effects",
+      "folder": "UI/Buttons/effects",
       "res_folder": "res://effects"
     },
     "ground_studio": {
@@ -380,7 +380,7 @@
       "save_normal": true,
       "look": "",
       "folder_automatic": true,
-      "folder": "Snowman/Animations/ground",
+      "folder": "UI/Buttons/ground",
       "res_folder": "res://ground"
     }
   }

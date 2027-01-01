@@ -1,0 +1,14 @@
+{
+  "format": "studio_icons",
+  "version": 1,
+  "tool": "Studio Tools 3.5",
+  "icons": {
+    "Collection": {
+      "picture": "Collection.png",
+      "made_from": "UI/Buttons/Button_Down.blend"
+    }
+  },
+  "files": {
+    "Collection.png": "ef4883b8224b01b1d20d144a45bd093fb13805f1"
+  }
+}

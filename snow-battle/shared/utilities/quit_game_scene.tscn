@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cuwbdhgts13eh"]
+
+[ext_resource type="Script" uid="uid://bpaw407bf2qlx" path="res://shared/utilities/quit_game_scene.gd" id="1_qs7rn"]
+
+[node name="QuitGameScene" type="Node" unique_id=979563256]
+script = ExtResource("1_qs7rn")

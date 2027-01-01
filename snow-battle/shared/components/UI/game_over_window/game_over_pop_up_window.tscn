@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://c0i13avdmsm4r"]
+
+[ext_resource type="Script" uid="uid://cex2vxxbihbqg" path="res://shared/components/UI/game_over_window/game_over_pop_up_window.gd" id="1_qhifc"]
+[ext_resource type="Texture2D" uid="uid://dt4lcihkmusxb" path="res://shared/components/UI/game_over_window/PopUpWindow.png" id="1_t4v74"]
+[ext_resource type="PackedScene" uid="uid://boj0ttu5xt11l" path="res://shared/components/UI/button/button.tscn" id="2_yivbm"]
+[ext_resource type="PackedScene" uid="uid://cuwbdhgts13eh" path="res://shared/utilities/quit_game_scene.tscn" id="4_m3x1r"]
+[ext_resource type="PackedScene" uid="uid://bqeko6a0sec16" path="res://shared/components/score_component/score_component.tscn" id="6_n8erg"]
+
+[node name="GameOverPopUpWindow" type="Control" unique_id=2007935771]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.80316544, 0.7797045)
+script = ExtResource("1_qhifc")
+
+[node name="WindowSprite" type="Sprite2D" parent="." unique_id=403139298]
+scale = Vector2(3.9960938, 3.9960938)
+texture = ExtResource("1_t4v74")
+
+[node name="RestartButton" parent="." unique_id=1642706912 instance=ExtResource("2_yivbm")]
+layout_mode = 1
+offset_top = 31.0
+offset_bottom = 31.0
+button_text = "Restart"
+
+[node name="Button" parent="." unique_id=2102355951 instance=ExtResource("2_yivbm")]
+layout_mode = 1
+offset_top = 179.0
+offset_bottom = 179.0
+button_text = "Quit Game"
+button_scene_redirect = ExtResource("4_m3x1r")
+
+[node name="Label" type="Label" parent="." unique_id=915704996]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="ScoreComponent" parent="." unique_id=1757786920 instance=ExtResource("6_n8erg")]
+layout_mode = 1
+offset_left = -126.0
+offset_top = -167.0
+offset_right = -126.0
+offset_bottom = -167.0
