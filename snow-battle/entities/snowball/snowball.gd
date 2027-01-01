@@ -8,6 +8,7 @@ var facing: Direction.Dir = Direction.Dir.S
 var direction := Vector2.DOWN
 @export var speed:= 400
 @export var damage: int = 1
+@onready var hit_audio: AudioStreamPlayer2D = $HitAudio
 
 @onready var animation_player: AnimationPlayer = $AnimationPlayer
 
@@ -34,5 +35,6 @@ func update_animation() -> void:
 
 func _on_body_entered(body: Node2D) -> void:
 	if body is Snowman:
+		hit_audio.play()
 		body.take_damage(damage)
 		animation_player.play("die")

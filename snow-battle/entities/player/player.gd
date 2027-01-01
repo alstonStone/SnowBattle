@@ -18,6 +18,10 @@ signal game_over
 @onready var attack_point: Marker2D = $AttackPoint
 @onready var health_component: HealthComponent = $HealthComponent
 @onready var player_hitbox: Area2D = $PlayerHitbox
+@onready var hurt_audio: AudioStreamPlayer2D = $SFX/HurtAudio
+@onready var die_audio: AudioStreamPlayer2D = $SFX/DieAudio
+@onready var slide_audio: AudioStreamPlayer2D = $SFX/SlideAudio
+@onready var throw_audio: AudioStreamPlayer2D = $SFX/ThrowAudio
 
 var state: State = State.IDLE
 var facing: Direction.Dir = Direction.Dir.S
@@ -66,6 +70,7 @@ func update_animation() -> void:
 
 
 func start_slide() -> void:
+	slide_audio.play()
 	state = State.SLIDE
 	current_speed = slide_speed
 	slide_timer.start()
@@ -89,6 +94,7 @@ func start_throw() -> void:
 
 func end_throw() -> void:
 	throw_snowball()
+	throw_audio.play()
 	current_speed = walk_speed
 	state = State.IDLE
 	
@@ -109,6 +115,7 @@ func _on_player_hitbox_body_entered(body: Node2D) -> void:
 		if body is Snowman:
 			disable_hurtbox()
 			health_component.take_damage(1)
+			hurt_audio.play()
 			if health_component.is_alive():
 				hurt_cooldown.start()
 			else:
@@ -118,6 +125,7 @@ func _on_player_hitbox_body_entered(body: Node2D) -> void:
 
 func die() -> void:
 	stop_all_timers()
+	die_audio.play()
 	state = State.DIE
 	current_speed = 0
 	animation_player.play("die")

@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://ccd4tiqfk587d" path="res://entities/snowball/snowball_assets/SnowBall_Colored_Thrown_sheet.png" id="1_p5mcj"]
 [ext_resource type="Script" uid="uid://cj7e48765ga1j" path="res://entities/snowball/snowball.gd" id="1_vvb8s"]
 [ext_resource type="Texture2D" uid="uid://fw1wnf5oq70g" path="res://shared/shared_assets/spark-white-64.png" id="3_46qw7"]
+[ext_resource type="AudioStream" uid="uid://cje8j74c6gsc7" path="res://shared/Audio/sb_hit.wav" id="4_k50v6"]
 
 [sub_resource type="Animation" id="Animation_vvb8s"]
 length = 0.001
@@ -576,5 +577,8 @@ libraries/ = SubResource("AnimationLibrary_vvb8s")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1723680751]
 position = Vector2(0, -2)
 shape = SubResource("CircleShape2D_p5mcj")
+
+[node name="HitAudio" type="AudioStreamPlayer2D" parent="." unique_id=41443902]
+stream = ExtResource("4_k50v6")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]

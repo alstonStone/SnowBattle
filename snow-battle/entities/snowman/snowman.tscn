@@ -5,6 +5,9 @@
 [ext_resource type="PackedScene" uid="uid://cxal1wdjvemlv" path="res://shared/components/health_component/health_component.tscn" id="2_06msl"]
 [ext_resource type="Texture2D" uid="uid://cim3gedpt4ivp" path="res://shared/shared_assets/explosion-frost-64.png" id="4_b1511"]
 [ext_resource type="Texture2D" uid="uid://cb7d3ebpuwp4b" path="res://entities/snowman/snowman_assets/Snowman_Windmill_Windmill_sheet.png" id="4_odwwk"]
+[ext_resource type="AudioStream" uid="uid://djnnyf14tnu34" path="res://shared/Audio/sm_spawn_better.wav" id="6_y6geb"]
+[ext_resource type="AudioStream" uid="uid://ceojcsom72n3x" path="res://shared/Audio/sm_hit.wav" id="7_sb8nv"]
+[ext_resource type="AudioStream" uid="uid://cy8ftlrwvwvdp" path="res://shared/Audio/sm_die.wav" id="8_266dw"]
 
 [sub_resource type="Animation" id="Animation_pntja"]
 length = 0.001
@@ -1047,6 +1050,17 @@ collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AttackRanges/WindmillAttackRange" unique_id=1246888883]
 shape = SubResource("CircleShape2D_qsof7")
+
+[node name="SFX" type="Node" parent="." unique_id=788333219]
+
+[node name="SpawnAudio" type="AudioStreamPlayer2D" parent="SFX" unique_id=1403007166]
+stream = ExtResource("6_y6geb")
+
+[node name="HitAudio" type="AudioStreamPlayer2D" parent="SFX" unique_id=2142056816]
+stream = ExtResource("7_sb8nv")
+
+[node name="DieAudio" type="AudioStreamPlayer2D" parent="SFX" unique_id=1726099136]
+stream = ExtResource("8_266dw")
 
 [connection signal="timeout" from="ActionTimers/WindmillAttackTime" to="." method="windmill_attack_stop"]
 [connection signal="timeout" from="ActionTimers/AttackCooldown" to="." method="reset_attack_cooldown"]

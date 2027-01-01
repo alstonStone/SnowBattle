@@ -30,6 +30,10 @@ player = NodePath("../Player")
 position = Vector2(-370, -388)
 player = NodePath("../Player")
 
+[node name="SnowmanSpawner3" parent="." unique_id=250623100 node_paths=PackedStringArray("player") instance=ExtResource("4_fc0e3")]
+position = Vector2(0, 251)
+player = NodePath("../Player")
+
 [node name="GameOverPopUpWindow" parent="." unique_id=2007935771 instance=ExtResource("6_ryrav")]
 visible = false
 z_index = 2

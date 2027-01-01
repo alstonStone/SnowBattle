@@ -13,6 +13,9 @@ signal killed(value: int)
 @onready var attack_cooldown: Timer = $ActionTimers/AttackCooldown
 @onready var attack_range_check: Timer = $ActionTimers/AttackRangeCheck
 @onready var health_component: HealthComponent = $HealthComponent
+@onready var spawn_audio: AudioStreamPlayer2D = $SFX/SpawnAudio
+@onready var hit_audio: AudioStreamPlayer2D = $SFX/HitAudio
+@onready var die_audio: AudioStreamPlayer2D = $SFX/DieAudio
 
 @export var speed := 100.0
 @export var walk_speed := 100
@@ -35,6 +38,7 @@ func setup(_max_health: int, _global_position: Vector2, _player: Player) -> void
 
 func _ready() -> void:
 	health_component.setup(max_health)
+	spawn_audio.play()
 
 
 
@@ -92,7 +96,9 @@ func take_damage(amount: int) -> void:
 	health_component.take_damage(amount)
 	if not health_component.is_alive():
 		die()
-		
+		die_audio.play()
+	else:
+		hit_audio.play()
 	
 func die() -> void:
 	killed.emit(kill_reward)
