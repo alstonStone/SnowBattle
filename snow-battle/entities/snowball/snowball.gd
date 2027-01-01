@@ -38,3 +38,7 @@ func _on_body_entered(body: Node2D) -> void:
 		hit_audio.play()
 		body.take_damage(damage)
 		animation_player.play("die")
+
+
+func _on_screen_exited() -> void:
+	queue_free()

@@ -581,4 +581,7 @@ shape = SubResource("CircleShape2D_p5mcj")
 [node name="HitAudio" type="AudioStreamPlayer2D" parent="." unique_id=41443902]
 stream = ExtResource("4_k50v6")
 
+[node name="VisibleOnScreenNotifier2D" type="VisibleOnScreenNotifier2D" parent="." unique_id=312642998]
+
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="screen_exited" from="VisibleOnScreenNotifier2D" to="." method="_on_screen_exited"]
