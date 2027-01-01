@@ -29,7 +29,7 @@ func _on_button_button_up() -> void:
 	button_sprite.texture = BUTTON_UP
 	label.position.x += 4
 	label.position.y -= 4
-	if button_scene_redirect != null:
+	if self.button_scene_redirect != null:
 		get_tree().change_scene_to_packed(button_scene_redirect)
 	else:
 		get_tree().call_deferred("reload_current_scene")

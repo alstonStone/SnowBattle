@@ -26,11 +26,11 @@ offset_top = 31.0
 offset_bottom = 31.0
 button_text = "Restart"
 
-[node name="Button" parent="." unique_id=2102355951 instance=ExtResource("2_yivbm")]
+[node name="QuitGame" parent="." unique_id=2102355951 instance=ExtResource("2_yivbm")]
 layout_mode = 1
 offset_top = 179.0
 offset_bottom = 179.0
-button_text = "Quit Game"
+button_text = "Quit"
 button_scene_redirect = ExtResource("4_m3x1r")
 
 [node name="Label" type="Label" parent="." unique_id=915704996]
