@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" uid="uid://boj0ttu5xt11l" path="res://shared/components/UI/button/button.tscn" id="2_nv5f0"]
 [ext_resource type="PackedScene" uid="uid://ci03uuina1tq6" path="res://game.tscn" id="3_6svrf"]
 [ext_resource type="PackedScene" uid="uid://cuwbdhgts13eh" path="res://shared/utilities/quit_game_scene.tscn" id="4_abhq5"]
+[ext_resource type="AudioStream" uid="uid://ujvmwj7qakwn" path="res://shared/shared_assets/MainMenu_music.wav" id="5_6svrf"]
 
 [node name="MainMenu" type="Node2D" unique_id=868829311]
 
@@ -37,3 +38,8 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 12
 theme_override_font_sizes/font_size = 32
 text = "SNOW BATTLE"
+
+[node name="MainMenuMusic" type="AudioStreamPlayer2D" parent="." unique_id=390935054]
+stream = ExtResource("5_6svrf")
+volume_db = 24.0
+autoplay = true

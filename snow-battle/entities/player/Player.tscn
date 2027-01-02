@@ -1912,15 +1912,19 @@ shape = SubResource("CircleShape2D_g3lhm")
 
 [node name="HurtAudio" type="AudioStreamPlayer2D" parent="SFX" unique_id=1252330577]
 stream = ExtResource("8_q57vx")
+volume_db = 24.0
 
 [node name="DieAudio" type="AudioStreamPlayer2D" parent="SFX" unique_id=1296990690]
 stream = ExtResource("9_ak4un")
+volume_db = 24.0
 
 [node name="SlideAudio" type="AudioStreamPlayer2D" parent="SFX" unique_id=2059339100]
 stream = ExtResource("10_1ms0h")
+volume_db = 24.0
 
 [node name="ThrowAudio" type="AudioStreamPlayer2D" parent="SFX" unique_id=988270746]
 stream = ExtResource("11_2rv2u")
+volume_db = 24.0
 
 [connection signal="timeout" from="ActionTimers/SlideTimer" to="." method="end_slide"]
 [connection signal="timeout" from="ActionTimers/ThrowTimer" to="." method="end_throw"]

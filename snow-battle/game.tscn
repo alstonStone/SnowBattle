@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://bqeko6a0sec16" path="res://shared/components/score_component/score_component.tscn" id="4_7jktm"]
 [ext_resource type="PackedScene" uid="uid://cphqxmuulspyk" path="res://entities/spawners/snowman_spawner/snowman_spawner.tscn" id="4_fc0e3"]
 [ext_resource type="PackedScene" uid="uid://c0i13avdmsm4r" path="res://shared/components/UI/game_over_window/game_over_pop_up_window.tscn" id="6_ryrav"]
+[ext_resource type="AudioStream" uid="uid://bfarfuxiq4ds3" path="res://shared/shared_assets/Game_music.wav" id="7_eow3j"]
 
 [node name="Game" type="Node2D" unique_id=916303497]
 y_sort_enabled = true
@@ -37,6 +38,11 @@ player = NodePath("../Player")
 [node name="GameOverPopUpWindow" parent="." unique_id=2007935771 instance=ExtResource("6_ryrav")]
 visible = false
 z_index = 2
+
+[node name="GameMusic" type="AudioStreamPlayer2D" parent="." unique_id=1394188564]
+stream = ExtResource("7_eow3j")
+volume_db = 15.0
+autoplay = true
 
 [connection signal="game_over" from="Player" to="." method="_on_player_game_over"]
 [connection signal="snowball_thrown" from="Player" to="." method="create_thrown_snowball"]

@@ -1055,12 +1055,15 @@ shape = SubResource("CircleShape2D_qsof7")
 
 [node name="SpawnAudio" type="AudioStreamPlayer2D" parent="SFX" unique_id=1403007166]
 stream = ExtResource("6_y6geb")
+volume_db = 24.0
 
 [node name="HitAudio" type="AudioStreamPlayer2D" parent="SFX" unique_id=2142056816]
 stream = ExtResource("7_sb8nv")
+volume_db = 24.0
 
 [node name="DieAudio" type="AudioStreamPlayer2D" parent="SFX" unique_id=1726099136]
 stream = ExtResource("8_266dw")
+volume_db = 24.0
 
 [connection signal="timeout" from="ActionTimers/WindmillAttackTime" to="." method="windmill_attack_stop"]
 [connection signal="timeout" from="ActionTimers/AttackCooldown" to="." method="reset_attack_cooldown"]
