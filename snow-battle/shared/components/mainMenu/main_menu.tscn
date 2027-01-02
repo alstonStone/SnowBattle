@@ -1,29 +1,39 @@
 [gd_scene format=3 uid="uid://cb1mcqw8n6iwr"]
 
-[ext_resource type="Texture2D" uid="uid://doe7qk6g5ophi" path="res://shared/components/mainMenu/main_menu_assets/Background.png" id="1_yu2v2"]
+[ext_resource type="Texture2D" uid="uid://dt4lcihkmusxb" path="res://shared/components/UI/game_over_window/PopUpWindow.png" id="1_nv5f0"]
 [ext_resource type="PackedScene" uid="uid://boj0ttu5xt11l" path="res://shared/components/UI/button/button.tscn" id="2_nv5f0"]
 [ext_resource type="PackedScene" uid="uid://ci03uuina1tq6" path="res://game.tscn" id="3_6svrf"]
 [ext_resource type="PackedScene" uid="uid://cuwbdhgts13eh" path="res://shared/utilities/quit_game_scene.tscn" id="4_abhq5"]
 
 [node name="MainMenu" type="Node2D" unique_id=868829311]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=232110489]
-position = Vector2(665, 353)
-scale = Vector2(4.3222656, 3.7620027)
-texture = ExtResource("1_yu2v2")
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1503550008]
+position = Vector2(639.5, 358.00003)
+scale = Vector2(5.0820317, 4.257813)
+texture = ExtResource("1_nv5f0")
+
+[node name="QuitButton" parent="." unique_id=1499385278 instance=ExtResource("2_nv5f0")]
+offset_left = 640.0
+offset_top = 576.0
+offset_right = 640.0
+offset_bottom = 576.0
+button_text = "Quit"
+button_scene_redirect = ExtResource("4_abhq5")
 
 [node name="PlayButton" parent="." unique_id=1642706912 instance=ExtResource("2_nv5f0")]
-offset_left = 361.0
-offset_top = 169.0
-offset_right = 361.0
-offset_bottom = 169.0
+offset_left = 640.0
+offset_top = 448.0
+offset_right = 640.0
+offset_bottom = 448.0
 button_text = "Play"
 button_scene_redirect = ExtResource("3_6svrf")
 
-[node name="QuitButton" parent="." unique_id=1499385278 instance=ExtResource("2_nv5f0")]
-offset_left = 361.0
-offset_top = 249.0
-offset_right = 361.0
-offset_bottom = 249.0
-button_text = "Quit"
-button_scene_redirect = ExtResource("4_abhq5")
+[node name="Label" type="Label" parent="." unique_id=1205716412]
+offset_left = 536.0
+offset_top = 259.0
+offset_right = 756.0
+offset_bottom = 304.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 12
+theme_override_font_sizes/font_size = 32
+text = "SNOW BATTLE"
